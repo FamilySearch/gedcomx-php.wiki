@@ -3,18 +3,15 @@ The purpose of this document is to help you get started using the gedcomx-php li
 ### Prerequisites
 * [Register as a FamilySearch Developer](https://familysearchcommunity.force.com/Developer/FSDev_DevRegistration) to obtain sandbox access.
 * [Register an app](https://familysearchcommunity.force.com/Developer/FSDev_MyApp_Creation) to obtain an app key.
-* (Optional) Create a person record on the FamilySearch Sandbox for testing.
-* Be familiar with the PHP language and tools.
-* Have PHP installed and configured on your local development environment.
-  * Install PHP (version 5.4 or greater).
-    * Windows: Use <a href="http://www.wampserver.com/en/">WampServer</a>, <a href="https://www.apachefriends.org/index.html">XAMPP</a>, or <a href="http://php.net/downloads.php">Manual Install</a>.
-    * Mac OS X: PHP should be pre-installed, or use Mamp Server.
-    * Linux: Use your package manager or build from source.
-  * Install Composer. On <a href="https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx">Linux/Unix/OSX</a> install globally. On <a href="https://getcomposer.org/doc/00-intro.md#installation-windows">Windows</a> follow the instructions.
-* Install <a href="http://git-scm.com/downloads">Git</a> for your platform (Mac OS, Windows, or Linux).  
-Git is needed during the library installation.
-**Note:** Mac developers might need to install the Xcode developer tools as part of this process. 
-You can verify that PHP, Composer, and Git are installed using the following commands:
+
+In addition, you need an environment to work with. This environment requires the following: PHP 5.4+
+* PHP 5.4+ (Language of this SDK)
+* [Git](http://git-scm.com/downloads) (Versioning system for coding)
+* [Composer](https://getcomposer.org/doc/00-intro.md) (PHP Packages Manager)
+
+*Note: Mac developers might need to install the Xcode developer tools as part of this process. *
+
+Once your environemnt is setup, you can verify that each of the required applications are installed by running this code (one line at a time) in your command line or command prompt.
 ```sh
 php -v
 composer --version
