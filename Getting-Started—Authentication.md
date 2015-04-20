@@ -29,9 +29,9 @@ First, choose a location for your project. This location can be any directory on
 Next, place the example files in your project directory. You can see them or download a zip at https://gist.github.com/dovy/eccab2dcc60e2d4572bc  At this point, you should have two files in your project directory. `familysearch-auth.php` and `read-person.php`
 
 ## Register Your Callback URL
-You need to specify the callback URL, in the app you created in FamilySearch. The callback URL is the path to your project files that FamilySearch sends information to after processing a request. 
+You need to specify the callback URL in the FamilySearch app you created. The callback URL is the path to your project files that FamilySearch sends information to after processing a request. 
 
-If you have the callback URL, then update your app with that URL. If you do not know your callback URL, you can have PHP run its own self-embedded server. To start the self-embedded server, run the following command at the command prompt from your project directory: `php -S localhost:5000`. Your project is now running at: http://localhost:5000/.
+If you have the callback URL, then update your app with that URL. If you do not know your callback URL, you can have PHP run its own self-embedded server. To start the self-embedded server, run the following command at the command prompt from your project directory: `php -S localhost:5000`. Your project is now running at http://localhost:5000/.
 
 If you are running the self-embedded server, the callback URL should look as follows: 
 ```
