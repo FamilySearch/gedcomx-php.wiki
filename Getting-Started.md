@@ -11,7 +11,7 @@ In addition, you need an environment to work with. This environment requires the
 * [Git](http://git-scm.com/downloads) (Versioning system for coding)
 * [Composer](https://getcomposer.org/doc/00-intro.md) (PHP Packages Manager)
 
-*Note: Mac developers might need to install the Xcode developer tools as part of this process. *
+*Note: Mac developers might need to install the Xcode developer tools as part of this process.*
 
 Once your environment is setup, you can verify that each of the required applications are installed by running this code (one line at a time) in your command line or command prompt.
 ```sh
