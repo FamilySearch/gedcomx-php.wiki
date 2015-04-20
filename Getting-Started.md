@@ -1,10 +1,8 @@
-# Getting Started with the FamilySearch PHP SDK
-
-The purpose of this document is to help you get started using the gedcomx-php library and interating with the FamilySearch API. We will demonstrait how to do authentication using oAuth 2.0 as well as perform a basic person read using the FamilySearch API.
+The purpose of this document is to help you get started using the gedcomx-php library and interacting with the FamilySearch API. We will step through the basic authentication process as well as perform a basic person read using the FamilySearch API.
 
 ### Prerequisites
 * [Register as a FamilySearch Developer](https://familysearchcommunity.force.com/Developer/FSDev_DevRegistration) to obtain sandbox access.
-* Register an app to obtain an app key. See step 2 of the <a href="https://familysearch.org/developers/docs/guides/getting-started">Getting Started Guide Overview</a>.</li>
+* [Register an app](https://familysearchcommunity.force.com/Developer/FSDev_MyApp_Creation) to obtain an app key.
 * (Optional) Create a person record on the FamilySearch Sandbox for testing.
 * Be familiar with the PHP language and tools.
 * Have PHP installed and configured on your local development environment.
