@@ -5,13 +5,15 @@ The purpose of this document is to help you get started using the gedcomx-php li
 * [Register an app](https://familysearchcommunity.force.com/Developer/FSDev_MyApp_Creation) to obtain an app key.
 
 In addition, you need an environment to work with. This environment requires the following: PHP 5.4+
-* PHP 5.4+ (Language of this SDK)
+* [PHP 5.4+](http://php.net/manual/en/install.php) (Language of this SDK)
+  * *You may also use pre-build environments like [WAMP Server](http://www.wampserver.com/) (Windows), [XAMPP](https://www.apachefriends.org/) (Windows), [MAMP](https://www.mamp.info/) (OS X), or [Vagrant](http://vagrantup.com/) (Any OS).*
+
 * [Git](http://git-scm.com/downloads) (Versioning system for coding)
 * [Composer](https://getcomposer.org/doc/00-intro.md) (PHP Packages Manager)
 
 *Note: Mac developers might need to install the Xcode developer tools as part of this process. *
 
-Once your environemnt is setup, you can verify that each of the required applications are installed by running this code (one line at a time) in your command line or command prompt.
+Once your environment is setup, you can verify that each of the required applications are installed by running this code (one line at a time) in your command line or command prompt.
 ```sh
 php -v
 composer --version
