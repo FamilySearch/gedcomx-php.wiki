@@ -26,7 +26,7 @@ git --version
 ## Project Setup
 First, choose a location for your project. This location can be any directory on your computer. You simply need to know where it is. For the greatest ease, your project should be accessible through your browser. Browser access is usually at http://localhost. If you do not know your project URL, we give you an example below where you can run PHP as its own server instead.
 
-Next, place the example files in your project directory. You can see them or download a zip at https://gist.github.com/dovy/eccab2dcc60e2d4572bc  At this point, you should have two files in your project directory. `familysearch-auth.php` and 'read-person.php'
+Next, place the example files in your project directory. You can see them or download a zip at https://gist.github.com/dovy/eccab2dcc60e2d4572bc  At this point, you should have two files in your project directory. `familysearch-auth.php` and `read-person.php`
 
 ## Register Your Callback URL
 You need to specify the callback URL, in the app you created in FamilySearch. The callback URL is the path to your project files that FamilySearch sends information to after processing a request. 
