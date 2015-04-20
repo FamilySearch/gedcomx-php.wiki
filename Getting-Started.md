@@ -3,6 +3,7 @@ The purpose of this document is to help you get started using the gedcomx-php li
 ### Prerequisites
 * [Register as a FamilySearch Developer](https://familysearchcommunity.force.com/Developer/FSDev_DevRegistration) to obtain sandbox access.
 * [Register an app](https://familysearchcommunity.force.com/Developer/FSDev_MyApp_Creation) to obtain an app key.
+  * *You may enter your callback URL at registration. This will be the web-accessible URL to the project you will create. If you don't know that now, it will be revisited later in this documentation. If you know it, the callback url will be as follows: `http://YOURURL/familysearch-auth.php`*
 
 In addition, you need an environment to work with. This environment requires the following: PHP 5.4+
 * [PHP 5.4+](http://php.net/manual/en/install.php) (Language of this SDK)
@@ -22,45 +23,24 @@ git --version
 
 
 
-<h3 id="scope">Scope</h3>
+## Project Setup
+First, choose a location for your project. This can be any directory on your computer. You simply need to know where it is. For the greatest ease, it should also be accessible via your browser. Usually this would exist on http://localhost. If, however, you cannot figure that out, we will give you an example below where you can run PHP as its own server.
 
-<p>This overview applies to web apps that use PHP to connect to the FamilySearch API. This document walks you through getting set up with your programming environment, installing the gedcomx-php SDK, authenticating, and reading a person record.</p>
+First, let's grab the example files. You can see them here or download a zip. https://gist.github.com/dovy/eccab2dcc60e2d4572bc  In the end you should have two files in your project directory. `familysearch-auth.php` and 'read-person.php'
 
+### Installing Code Dependencies
+With the sample files in place, you're ready to install the SDK and its dependencies. Run the following command in your command prompt.
+```
+composer require gedcomx/gedcomx-php
+```
 
+## Register Callback URL
+With your app created, you need to specify a callback URL. This is the URL that FamilySearch sends information to as soon as an user authenticates their account. Return to 
 
-<h2 id="the-familysearch-php-sdk">The FamilySearch PHP SDK</h2>
+This is the path to your files being served by the web.
 
-<p>FamilySearch has developed a Software Development Kit (SDK) to help you connect your PHP app with the FamilySearch API. The FamilySearch API utilizes the GEDCOM X RS specification. This specification has been implemented in the gedcomx-php library, which also includes the FamilySearch PHP SDK.</p>
-
-<p>You can view more information about the gedcomx-php library here:</p>
-
-<ul>
-<li><a href="https://github.com/familysearch/gedcomx-php">Github Project</a></li>
-<li><a href="https://familysearch.github.io/gedcomx-php/">Documentation</a></li>
-</ul>
-
-
-
-<h2 id="project-setup">Project Setup</h2>
-
-<p><strong>Important!</strong> This document assumes you have a project directory in which you can place the sample code found below. This could be an existing PHP project, or you can create a new project by simply creating an empty directory in a location of your choice.</p>
-
-
-
-<h3 id="installation">Installation</h3>
-
-<p>The gedcomx-php library uses <a href="https://getcomposer.org">Composer</a> to manage dependencies. To install the gedcomx-php library, from your project root directory on a console command line, run the following command:</p>
-
-<pre class="prettyprint"><code class=" hljs lasso">composer <span class="hljs-keyword">require</span> gedcomx/gedcomx<span class="hljs-attribute">-php</span></code></pre>
-
-<p>You need to <code>require</code> the Composer autoloader in order to make use of the Composer installed libraries. Just add the following line to your bootstrap process:</p>
-
-
-
-<pre class="prettyprint"><code class="language-php hljs "><span class="hljs-keyword">require</span> <span class="hljs-string">'vendor/autoload.php'</span>;</code></pre>
-
-
-
+## Usage
+Now you must make two small modification
 <h2 id="usage">Usage</h2>
 
 <p>This section shows the specific programming steps using PHP for the following operations.</p>
