@@ -104,9 +104,4 @@ In your browser, access the `read-user.php` file in your PHP project directory, 
 
 #### Sample Code—Read Person Relationships
 
-#### Configure the Code
 
-**Important!** Your sample code must be configured.
-
-* Login to the [FamilySearch developer site](https://familysearchcommunity.force.com/Developer/FSDev_CommunitiesCustomLogin?startURL=%2FFSDev_MyDevHomePage), and add `http://localhost:5000/familysearch-auth.php` as a Redirect URI to your registered FamilySearch app.
-* Copy and paste your app key as the value of the CLIENT_ID constant (line 8 of familysearch-auth.php).
