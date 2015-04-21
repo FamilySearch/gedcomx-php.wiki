@@ -55,7 +55,7 @@ composer require gedcomx/gedcomx-php
 
 
 ## Try Out Your Project
-Visit your project to see if it works! The first page to visit in your browser is `familysearch-auth.php`at [http://localhost:5000/familysearch-auth.php](http://localhost:5000/familysearch-auth.php). You will be directed to FamilySearch to authenticate your sandbox user. On success, the page will instruct you to visit `read-person.php` at [http://localhost:5000/read-person.php](http://localhost:5000/read-person.php)
+Visit your project to see if it works! The first page to visit in your browser is `familysearch-auth.php` (at [http://localhost:5000/familysearch-auth.php](http://localhost:5000/familysearch-auth.php) if you are using the embedded server). You will be directed to FamilySearch to authenticate your sandbox user. On success, the page will instruct you to visit `read-person.php` (at [http://localhost:5000/read-person.php](http://localhost:5000/read-person.php) if you are using the embedded server).
 
 # Congratulations
 You just interacted with the FamilySearch API by using the PHP SDK to obtain authentication, and read a person record.
