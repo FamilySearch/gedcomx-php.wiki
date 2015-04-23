@@ -1,7 +1,5 @@
 The purpose of this document is to help you get started using the gedcomx-php library to interact with the FamilySearch API. We will step through the authentication process, and perform a person read using the FamilySearch API.
 
-For details, see the [gedcomx-php documentation](http://familysearch.github.io/gedcomx-php/).
-
 ### Prerequisites
 * [Register as a FamilySearch Developer](https://familysearchcommunity.force.com/Developer/FSDev_DevRegistration) to obtain sandbox access.
 * [Register an app](https://familysearchcommunity.force.com/Developer/FSDev_MyApp_Creation) to obtain an app key.
