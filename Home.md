@@ -1,3 +1,6 @@
 Welcome to the gedcomx-php wiki!
 
-Here you can learn to use the FamilySearch PHP SDK to enable your apps to help users in the genealogical process.
+Here you can learn to use the FamilySearch gedcomx-php software development kit (SDK).
+We have documented how your apps can perform some of the most common and useful operations in the genealogical process. You will find example code that you can test and modify to meet your needs.
+
+For complete details of the gedcomx-php SDK, see the [gedcomx-php documentation](http://familysearch.github.io/gedcomx-php/).
