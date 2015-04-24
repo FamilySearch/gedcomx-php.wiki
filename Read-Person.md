@@ -1,6 +1,6 @@
-# Read People with the FamilySearch PHP SDK
+# Read People Using the FamilySearch PHP SDK
 
-This document applies to web apps that use PHP to connect to the FamilySearch API. Explanations are provided for the following types of person read APIs, and suggestions are given on which to use:
+This document applies to web apps that use PHP to connect to the FamilySearch API. Explanations, suggestions, and code samples are provided for the following types of person read operatons:
 
  - Read person ID (PID)
  - Read current user
@@ -8,25 +8,8 @@ This document applies to web apps that use PHP to connect to the FamilySearch AP
 
 ## Prerequisites
 
-* [Register as a FamilySearch Developer](https://familysearchcommunity.force.com/Developer/FSDev_DevRegistration) to obtain sandbox access.
-* [Register an app](https://familysearchcommunity.force.com/Developer/FSDev_MyApp_Creation) to obtain an app key.
-  * *You may enter the callback URL for your app at registration. The callback URL is the web-accessible URL to the project you will create. If you do not know the project URL now, it will be revisited later in this document. If you know the project URL, the callback URL is `http://YOURPROJECTURL/familysearch-auth.php`*
+* Setup as described in the FamilySearch PHP SDK [Getting Started—Authentication]() document.
 
-Your work environment must include the following applications:
-* [PHP 5.4+](http://php.net/manual/en/install.php) (The language of this SDK)
-  * *You can also use pre-build environments like [WAMP Server](http://www.wampserver.com/) (Windows), [XAMPP](https://www.apachefriends.org/) (Windows), [MAMP](https://www.mamp.info/) (OS X), or [Vagrant](http://vagrantup.com/) (Any OS).*
-
-* [Git](http://git-scm.com/downloads) (Versioning system for coding)
-* [Composer](https://getcomposer.org/doc/00-intro.md) (PHP Packages Manager)
-
-**Note:** Mac developers might need to install the Xcode developer tools as part of this process.
-
-You can verify that each of the required applications is installed by running the following code one line at a time, at your command line or command prompt:
-```sh
-php -v
-git --version
-composer --version
-```
 ### Setup
 
 #### Create a Project
