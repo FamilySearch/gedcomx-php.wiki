@@ -68,22 +68,24 @@ You should read by PID when ever you need information other than relationships a
 
 ####Sample Code—Read PID
 
-In your browser, access the `read-PID.php` file in your PHP SDK project directory (at http://localhost:5000/read-PID.php if you are using the embedded server). Enter a PID of a person in your sandbox, and examine the information displayed.
+In your browser, access the `read-PID.php` file in your PHP SDK project directory (at [http://localhost:5000/read-PID.php](http://localhost:5000/read-PID.php) if you are using the embedded server). Enter a PID of a person in your sandbox, and examine the information displayed.
 
 ### Read Current User
 When you read the current user, you get the information about the person who is currently logged in to FamilySearch. The information returned is the same detail as the information returned when you read a specific PID, but it is the information for the current person logged in to FamilySearch.
 
 #### Sample Code—Read Current User
 
-In your browser, access the `read-user.php` file in your PHP SDK project directory (at http://localhost:5000/read-user.php if you are using the embedded server), and examine the information displayed. 
+In your browser, access the `read-user.php` file in your PHP SDK project directory (at [http://localhost:5000/read-user.php](http://localhost:5000/read-user.php) if you are using the embedded server), and examine the information displayed. 
 
 
 ### Read Person Relationships
 When you read the relationships of a person, your are given the following information:
+  * Parent-child relationships
+  * Spouse relationships
 
 #### Sample Code—Read Person Relationships
 
-In your browser, access the `read-relationships.php` file in your PHP SDK project directory (at http://localhost:5000/read-relationships.php if you are using the embedded server)., and examine the information displayed.
+In your browser, access the `read-relationships.php` file in your PHP SDK project directory (at [http://localhost:5000/read-relationships.php](http://localhost:5000/read-relationships.php) if you are using the embedded server), and examine the information displayed.
 
 #Congratulations!
 
