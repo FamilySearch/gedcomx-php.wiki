@@ -24,20 +24,20 @@ git --version
 
 
 ## Project Setup
-First, choose a location for your project. This location can be any directory on your computer. You simply need to know where it is. For the greatest ease, your project should be accessible through your browser. Browser access is usually at http://localhost. If you do not know your project URL, we give you an example below where you can run PHP as its own server instead.
+First, choose a location for your project. This location can be any directory on your computer. You simply need to know where it is. 
+
+For the greatest ease, your project should be accessible through your browser. The web server you use should allow browser access to your files at URL http://localhost. If you do not know the URL to use, we give you an example below where you can run PHP as its own server for testing purposes.
 
 Next, place the [example files](https://gist.github.com/fsdevsupport/d4a176d001e72e9b1dee) in your project directory. At this point, you should have two files in your project directory. `familysearch-auth.php` and `read-person.php`
 
 ## Register Your Callback URL
-You need to specify the callback URL in the FamilySearch app you created. The callback URL is the path to your project files that FamilySearch sends information to after processing a request. 
+Specify at [My Apps](https://familysearchcommunity.force.com/Developer/FSDev_MyAppsListPage), the callback URL in the FamilySearch app you are using. The callback URL is the path to your project files that FamilySearch sends information to after processing a request. 
 
-If you have the callback URL, then update your app with that URL. If you do not know your callback URL, you can have PHP run its own self-embedded server. To start the self-embedded server, run the following command at the command prompt from your project directory: `php -S localhost:5000`. Your project is now running at http://localhost:5000/.
-
-If you are running the self-embedded server, the callback URL should look as follows: 
+  * If you know the callback URL, then update your app with that URL. 
+  * If you do not know your callback URL, you can have PHP run its own self-embedded server and use the following URL:
 ```
 http://localhost:5000/familysearch-auth.php
 ```
-If you use a different URL, then replace `http://localhost:5000/` with the appropriate URL.
 
 ### Modify the Sample Code
 You need to make two small changes to the sample code in file `familysearch-auth.php`. 
@@ -48,7 +48,10 @@ Optionally in the `read-person.php` file, you can specify the person in the sand
 
 
 ### Install Code Dependencies
-With the sample files in place, install the SDK and its dependencies. Run the following command at your command prompt.
+
+  * Start the self-embedded server if you are not using your own web server. Run the following command at the command prompt from your project directory: `php -S localhost:5000`. Your project is now running at `http://localhost:5000/`.
+
+  * Install the SDK and its dependencies. Run the following command at your command prompt.
 ```
 composer require gedcomx/gedcomx-php
 ```
@@ -57,5 +60,5 @@ composer require gedcomx/gedcomx-php
 ## Try Out Your Project
 Visit your project to see if it works! The first page to visit in your browser is `familysearch-auth.php` (at [http://localhost:5000/familysearch-auth.php](http://localhost:5000/familysearch-auth.php) if you are using the embedded server). You will be directed to FamilySearch to authenticate your sandbox user. On success, the page will instruct you to visit `read-person.php` (at [http://localhost:5000/read-person.php](http://localhost:5000/read-person.php) if you are using the embedded server).
 
-# Congratulations
+# Congratulations!
 You just interacted with the FamilySearch API by using the PHP SDK to obtain authentication, and read a person record.
