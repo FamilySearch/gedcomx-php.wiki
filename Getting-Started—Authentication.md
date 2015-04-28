@@ -15,13 +15,11 @@ Your work environment must include the following applications:
 **Note:** Mac developers might need to install the Xcode developer tools as part of this process.
 
 You can verify that each of the required applications is installed by running the following code one line at a time, at your command line or command prompt:
-```sh
+```
 php -v
 composer --version
 git --version
 ```
-
-
 
 ## Project Setup
 First, choose a location for your project. This location can be any directory on your computer. You simply need to know where it is. 
@@ -34,10 +32,8 @@ Next, place the [example files](https://gist.github.com/fsdevsupport/d4a176d001e
 Specify at [My Apps](https://familysearchcommunity.force.com/Developer/FSDev_MyAppsListPage), the callback URL in the FamilySearch app you are using. The callback URL is the path to your project files that FamilySearch sends information to after processing a request. 
 
   * If you know the callback URL, then update your app with that URL. 
-  * If you do not know your callback URL, you can have PHP run its own self-embedded server and use the following URL:
-```
-http://localhost:5000/familysearch-auth.php
-```
+  * If you do **not** know your callback URL, you can have PHP run its own self-embedded server and use the following URL:
+`http://localhost:5000/familysearch-auth.php`
 
 ### Modify the Sample Code
 You need to make two small changes to the sample code in file `familysearch-auth.php`. 
@@ -49,13 +45,11 @@ Optionally in the `read-person.php` file, you can specify the person in the sand
 
 ### Install Code Dependencies
 
-  * Start the self-embedded server if you are not using your own web server. Run the following command at the command prompt from your project directory: `php -S localhost:5000`. Your project is now running at `http://localhost:5000/`.
-
-  * Install the SDK and its dependencies. Run the following command at your command prompt.
-```
-composer require gedcomx/gedcomx-php
-```
-
+  * Install the SDK and its dependencies. Run the following command at your command prompt.  
+`composer require gedcomx/gedcomx-php`
+  * If you are not using your own web server, start the self-embedded server using the following command at the command prompt from your project directory:  
+`php -S localhost:5000`  
+Your project is now running at `http://localhost:5000/`.
 
 ## Try Out Your Project
 Visit your project to see if it works! The first page to visit in your browser is `familysearch-auth.php` (at [http://localhost:5000/familysearch-auth.php](http://localhost:5000/familysearch-auth.php) if you are using the embedded server). You will be directed to FamilySearch to authenticate your sandbox user. On success, the page will instruct you to visit `read-person.php` (at [http://localhost:5000/read-person.php](http://localhost:5000/read-person.php) if you are using the embedded server).
