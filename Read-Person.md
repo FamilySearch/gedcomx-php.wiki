@@ -22,9 +22,6 @@ read-pid.php
 read-user.php
 read-relationships.php
 ```
-#### Register Callback URLs
-For each file in your project, register a redirect URI in the FamilySearch app you are using for this project.
-Go to [My Apps](https://familysearchcommunity.force.com/Developer/FSDev_MyAppsListPage) on the FamilySearch partner developer site.
 
 ## Usage
  
@@ -89,4 +86,4 @@ In your browser, access the `read-relationships.php` file in your PHP SDK projec
 
 #Congratulations!
 
-You have just completed examination of three of the Person Read resources. 
+You have just used three of the Person Read resources to access FamilySearch person information by using the FamilySearch PHP SDK. 
