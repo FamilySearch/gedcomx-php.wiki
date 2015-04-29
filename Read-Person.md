@@ -66,9 +66,7 @@ Read by PID when ever you need just the information about the person.
 
 ####Sample Code—Read PID
 
-In your browser, access the `enter-pid.php` file and enter a PID of a person in your sandbox.
-
-Access the `read-PID.php` file in your PHP SDK project directory (at [http://localhost:5000/read-PID.php](http://localhost:5000/read-PID.php) if you are using the embedded server). Examine the information displayed.
+In your browser, access the `enter-pid.php` file (at [http://localhost:5000/enter-pid.php](http://localhost:5000/enter-pid.php) if you are using the embedded server) and enter a PID of a person in your sandbox. The app will access the `read-PID.php` file in your PHP SDK project directory and display information about the person.
 
 ### Read Current User
 When you read the current user, you get the information about the person who is currently logged in to FamilySearch. The information returned is the same detail as the information returned when you read a specific PID, but it is the information for the current person logged in to FamilySearch.
