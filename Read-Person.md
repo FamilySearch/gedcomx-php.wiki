@@ -66,7 +66,7 @@ Read by PID when ever you need just the information about the person.
 
 ####Sample Code—Read PID
 
-In your browser, access the `enter-pid.php' file and enter a PID of a person in your sandbox.
+In your browser, access the `enter-pid.php` file and enter a PID of a person in your sandbox.
 
 Access the `read-PID.php` file in your PHP SDK project directory (at [http://localhost:5000/read-PID.php](http://localhost:5000/read-PID.php) if you are using the embedded server). Examine the information displayed.
 
