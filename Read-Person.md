@@ -76,10 +76,32 @@ In your browser, access the `read-user.php` file in your PHP SDK project directo
 
 
 ### Read Person Relationships
-When you read the relationships of a person, your are given the following information:
-  * Parent-child relationships
-  * Spouse relationships
-
+When you read a person with relationships, you are given the following information:
+ - Personal information of the person
+ - Links to the following relationships:
+    - "artifacts" 
+    - "change-history" 
+    * "child-relationships"
+    * "children"
+    * "collection" 
+    * "descendancy" 
+    * "discussion-references"
+    * "evidence-references"
+    * "matches"
+    * "merge"
+    * "non-matches" 
+    * "notes"
+    * "parent-relationships"
+    * "parents"
+    * "person-with-relationships" 
+    * "person"
+    * "portrait"
+    * "portraits"
+    * "source-descriptions"
+    * "source-references"
+    * "spouse-relationships"
+    * "spouses" 
+ 
 #### Sample Code—Read Person Relationships
 
 In your browser, access the `read-relationships.php` file in your PHP SDK project directory (at [http://localhost:5000/read-relationships.php](http://localhost:5000/read-relationships.php) if you are using the embedded server), and examine the information displayed.
