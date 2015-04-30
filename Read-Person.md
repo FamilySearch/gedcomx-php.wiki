@@ -62,7 +62,7 @@ When you read a person using a PID, you receive the following information:
 
 The information you read is cached in local memory so that you can potentially increase the performance of your app. See the [Caching guide](https://familysearch.org/developers/docs/guides/caching), to consider how caching can increase performance.
 
-Read by PID when ever you need just the information about the person.
+Read a person record by PID when you have a PID and you need just the information about the person.
 
 ####`Sample Code—Read PID`
 
@@ -71,7 +71,7 @@ In your browser, access the `enter-pid.php` file (at [http://localhost:5000/ente
 The app will access the `read-PID.php` file in your PHP SDK project directory and display information about the person.
 
 ### Read Current User
-When you read the current user, you get the information about the person who is currently logged in to FamilySearch. The information returned is the same detail as the information returned when you read a specific PID, but it is the information for the current person logged in to FamilySearch.
+When you read the current user, you get the information about the person who is currently logged in to FamilySearch. The information returned is the same detail as the information returned when you read a person by specific PID, but it is the information for the current person logged in to FamilySearch.
 
 This is just an easy way to get information (such as PID) about the current user. You might use this function as a starting point to begin traversing a tree.
 
@@ -81,13 +81,13 @@ In your browser, access the `read-user.php` file in your PHP SDK project directo
 
 
 ### Read Person Relationships
-When you read a person with relationships, you are given the same person information that is returned when you read a person, plus the following relationships information:
+When you read a person with relationships, you get the same person information that is returned when you read a person by PID, plus the following relationships information:
  - Couple relationships—Identifies who the person is designated as a couple with. This could be a spouse, or joint parent (biological or adoptive).
  - Parent Child relationships—Identifies each known individual parent of a child (biological or adoptive)
- - Child and Parents Relationships—Identifies the couples related to the child
-With these relationships, you can quickly locate spouses, children and parents of the person, and identify whether the children are adopted or biological.
+ - Child and Parents relationships—Identifies the couples related to the child
+and the relationships of the child to those parents. You can quickly locate spouses, children, and parents of the person, and identify whether the child is adopted or biological.
 
-Read a person with relationships to traverse a tree.
+Read a person with relationships in order to traverse a tree.
  
 ####`Sample Code—Read Person Relationships`
 
