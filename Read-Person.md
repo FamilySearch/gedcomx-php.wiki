@@ -1,6 +1,6 @@
 # Read People Using the FamilySearch PHP SDK
 
-This document applies to web apps that use PHP to connect to the FamilySearch API. Explanations, suggestions, and code samples are provided for the following types of person read operatons:
+This document applies to web apps that use PHP to connect to the FamilySearch API. Explanations, suggestions, and code samples are provided for the following types of person read operations:
 
  - Read person ID (PID)
  - Read current user
@@ -60,35 +60,41 @@ When you read a person using a PID, you receive the following information:
  - Conclusion information
  - Source information
 
-The information your read is cached in local memory so that you can potentially increase the performance of your app. See the [Caching guide](https://familysearch.org/developers/docs/guides/caching), to consider how caching can increase performance.
+The information you read is cached in local memory so that you can potentially increase the performance of your app. See the [Caching guide](https://familysearch.org/developers/docs/guides/caching), to consider how caching can increase performance.
 
 Read by PID when ever you need just the information about the person.
 
-####Sample Code—Read PID
+####`Sample Code—Read PID`
 
-In your browser, access the `enter-pid.php` file (at [http://localhost:5000/enter-pid.php](http://localhost:5000/enter-pid.php) if you are using the embedded server) and enter a PID of a person in your sandbox. The app will access the `read-PID.php` file in your PHP SDK project directory and display information about the person.
+In your browser, access the `enter-pid.php` file (at [http://localhost:5000/enter-pid.php](http://localhost:5000/enter-pid.php) if you are using the embedded server) and enter a PID of a person in your sandbox. You can get a PID by logging in to your sandbox and viewing a person's information. 
+
+The app will access the `read-PID.php` file in your PHP SDK project directory and display information about the person.
 
 ### Read Current User
 When you read the current user, you get the information about the person who is currently logged in to FamilySearch. The information returned is the same detail as the information returned when you read a specific PID, but it is the information for the current person logged in to FamilySearch.
 
-#### Sample Code—Read Current User
+This is just an easy way to get information (such as PID) about the current user. You might use this function as a starting point to begin traversing a tree.
+
+####`Sample Code—Read Current User`
 
 In your browser, access the `read-user.php` file in your PHP SDK project directory (at [http://localhost:5000/read-user.php](http://localhost:5000/read-user.php) if you are using the embedded server), and examine the information displayed. 
 
 
 ### Read Person Relationships
 When you read a person with relationships, you are given the same person information that is returned when you read a person, plus the following relationships information:
- - Couple relationships
- - Parent Child relationships
- - Child and Parents Relationships
-With these relationships, you can quickly locate spouses, children and parents of the person, and identify whether the children are adopted or genetic.
+ - Couple relationships—Identifies who the person is designated as a couple with. This could be a spouse, or joint parent (biological or adoptive).
+ - Parent Child relationships—Identifies each known individual parent of a child (biological or adoptive)
+ - Child and Parents Relationships—Identifies the couples related to the child
+With these relationships, you can quickly locate spouses, children and parents of the person, and identify whether the children are adopted or biological.
 
-Use the read person with relationships to traverse a tree.
+Read a person with relationships to traverse a tree.
  
-#### Sample Code—Read Person Relationships
+####`Sample Code—Read Person Relationships`
 
 In your browser, access the `read-relationships.php` file in your PHP SDK project directory (at [http://localhost:5000/read-relationships.php](http://localhost:5000/read-relationships.php) if you are using the embedded server), and examine the information displayed.
 
 #Congratulations!
 
 You have just used three of the Person Read resources to access FamilySearch person information by using the FamilySearch PHP SDK. 
+
+For more PHP SDK sample code see the [PHP SDK functional test suite](https://github.com/FamilySearch/api-tests/tree/master/gedcom-php-api-tests/tests/Functional).
