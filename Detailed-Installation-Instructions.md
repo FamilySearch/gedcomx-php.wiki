@@ -1,4 +1,4 @@
-# Prerequisites
+## Prerequisites
 
 * You must have installed [PHP 5.4+](http://php.net/manual/en/install.php) (The language of this SDK)
   * *You can install PHP using pre-built environments such as [WAMP Server](http://www.wampserver.com/) (Windows), [XAMPP](https://www.apachefriends.org/) (Windows), [MAMP](https://www.mamp.info/) (OS X), or [Vagrant](http://vagrantup.com/) (Any OS).*
@@ -15,7 +15,7 @@ composer --version
 git --version
 ```
 
-# Installation Steps
+## Installation Steps
 
 GEDCOM X PHP uses [composer](https://getcomposer.org) to manage dependencies. These instructions assume that you have installed [Composer globally](https://getcomposer.org/doc/00-intro.md#globally). 
 
