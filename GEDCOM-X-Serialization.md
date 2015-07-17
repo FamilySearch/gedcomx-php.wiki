@@ -1,4 +1,4 @@
-# Serialize GEDCOM X
+## Serialize GEDCOM X
  
 ```php
 use Gedcomx\Gedcomx;
@@ -23,7 +23,7 @@ $gedcomx->setSourceDescriptions(array(source1, ...));
 $json = $gedcomx->toJson();
 ```
 
-# Deserialize GEDCOM X
+## Deserialize GEDCOM X
  
 ```php
 use Gedcomx\Gedcomx;
