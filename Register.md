@@ -5,8 +5,8 @@ The purpose of this document is to help you register yourself and your app with 
 
 ## Register Your App
 Login to the FamilySearch developer site and go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage). Create an app to obtain an app key. You will need to add a callback URL. The callback URL is the web-accessible URL to your PHP project files. 
- * If you know the project URL, the callback URL format is `http://YOURPROJECTURL/familysearch-auth.php`
+ * If you know your project URL, the callback URL format is `http://YOURPROJECTURL/YOURAPPNAME.php`
  * If you do **not** know your callback URL, you can have PHP run its own self-embedded server and use the following URL:
-`http://localhost:5000/familysearch-auth.php`
+`http://localhost:5000/YOURAPPNAME.php`
 
 **NOTE:** Be sure to Save after you Add the URL.
