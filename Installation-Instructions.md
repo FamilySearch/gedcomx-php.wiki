@@ -10,7 +10,7 @@ Prior to installing the GEDCOM X PHP SDK you must install the following componen
 
 **Note:** Mac developers might need to install the Xcode developer tools as part of this process.
 
-You can verify that each of the required applications is installed by running the following code one line at a time, at your command line or command prompt:
+You can verify that each of the required components is installed by running the following commands one line at a time, at your command line or command prompt:
 ```
 php -v
 composer --version
