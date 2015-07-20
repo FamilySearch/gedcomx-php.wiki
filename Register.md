@@ -1,7 +1,7 @@
 The purpose of this document is to help you register yourself and your app with FamilySearch.
 
 ##Partner Registration
-* If you do not already have access to the FamilySearch sandbox, [Register as a FamilySearch Developer](https://gmrs.force.com/Developer/FSDev_DevRegistration) to obtain sandbox access.
+* If you do not already have access to the FamilySearch sandbox, [Register as a FamilySearch Developer](https://grms.force.com/Developer/FSDev_DevRegistration) to obtain sandbox access.
 
 ## Register Your App
 Login to the FamilySearch developer site and go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage). Create an app to obtain an app key. You will need to add a callback URL. The callback URL is the web-accessible URL to your PHP project files. 
