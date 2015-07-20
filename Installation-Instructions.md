@@ -1,10 +1,12 @@
 ## Prerequisites
 
-* You must have installed [PHP 5.4+](http://php.net/manual/en/install.php) (The language of this SDK)
+Prior to installing the GEDCOM X PHP SDK you must install the following components.
+
+* [PHP 5.4+](http://php.net/manual/en/install.php) (The language of this SDK)
   * *You can install PHP using pre-built environments such as [WAMP Server](http://www.wampserver.com/) (Windows), [XAMPP](https://www.apachefriends.org/) (Windows), [MAMP](https://www.mamp.info/) (OS X), or [Vagrant](http://vagrantup.com/) (Any OS).*
 
-* You must have installed [Git](http://git-scm.com/downloads) (Versioning system for coding)
-* You must have installed [Composer](https://getcomposer.org/doc/00-intro.md) (PHP Packages Manager)
+* [Git](http://git-scm.com/downloads) (Versioning system for coding)
+* [Composer](https://getcomposer.org/doc/00-intro.md) (PHP Packages Manager)
 
 **Note:** Mac developers might need to install the Xcode developer tools as part of this process.
 
@@ -21,28 +23,28 @@ GEDCOM X PHP uses [composer](https://getcomposer.org) to manage dependencies. Th
 
 1.  To install, run the following command from the root of your project:
 
-```
-composer require gedcomx/gedcomx-php
-```
+    ```
+    composer require gedcomx/gedcomx-php
+    ```
 
-Alternatively, you can add the following configuration to an existing compser.json file and then run the `composer install` command.
+    Alternatively, you can add the following configuration to an existing compser.json file and then run the `composer install` command.
 
-```json
-{
-    "require": {
+    ```json
+    {
+        "require": {
         "gedcomx/gedcomx-php": "^1.1"
+        }
     }
-}
-```
+    ```
 
 2. If you are not already using other Composer managed libraries, you add the [Composer Autoloader](https://getcomposer.org/doc/01-basic-usage.md#autoloading) to your project.
 
-```php
-require 'vendor/autoload.php';
-```
+    ```php
+    require 'vendor/autoload.php';
+    ```
 
 3. Import desired classes by using the `use` operator:
 
-```php
-use Gedcomx\Extensions\FamilySearch\Rs\Client\FamilySearchClient;
-```
+    ```php
+    use Gedcomx\Extensions\FamilySearch\Rs\Client\FamilySearchClient;
+    ```
