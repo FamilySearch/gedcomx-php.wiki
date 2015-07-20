@@ -6,6 +6,4 @@
 **Usage Docs (Start Coding)**
 * [[Authenticate]]
 
-**Sample App**
-  
-[Sample App]()
+**[Sample App]()**
