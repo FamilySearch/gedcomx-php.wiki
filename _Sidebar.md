@@ -2,7 +2,7 @@
 * [[Register as a Partner|Register]]
 
 **Usage Docs (Start Coding)**
-* [[Setup a Usage Workshop Project|Setup]]
+* [[Setup a Workshop Project|Setup]]
 * [[Authenticate]]
 
 **[Sample App]()**
