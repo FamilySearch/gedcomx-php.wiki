@@ -7,7 +7,7 @@ The purpose of this document is to help you set up a PHP project so you can deve
 * Place the [example files]() in your project directory. At this point, you should have file `helloFS.php` in your project directory.
 
 ## Register Your Callback URL
-Login to the FamilySearch developer site and go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage). Create an app to obtain an app key. You will need to add a callback URL. The callback URL is the web-accessible URL to your PHP project files. 
+Login to the FamilySearch developer site and go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage). Either create an app to obtain an app key or edit an existing app. Add a callback URL that points to your PHP project. 
  * If you know the project URL, the callback URL format is `http://YOURPROJECTURL/HelloFS.php`
  * If you do **not** know your callback URL, you can have PHP run its own self-embedded server and use the following URL:
 `http://localhost:5000/HelloFS.php`
