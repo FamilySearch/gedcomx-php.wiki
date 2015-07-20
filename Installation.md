@@ -1,6 +1,6 @@
 ## Prerequisites
 
-Prior to installing the GEDCOM X PHP SDK you must install the following components.
+Prior to installing the gedcomx-php SDK you must install the following components.
 
 * [PHP 5.4+](http://php.net/manual/en/install.php) (The language of this SDK)
   * *You can install PHP using pre-built environments such as [WAMP Server](http://www.wampserver.com/) (Windows), [XAMPP](https://www.apachefriends.org/) (Windows), [MAMP](https://www.mamp.info/) (OS X), or [Vagrant](http://vagrantup.com/) (Any OS).*
