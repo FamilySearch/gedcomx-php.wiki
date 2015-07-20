@@ -2,7 +2,7 @@ The purpose of this document is to help you set up a PHP project so you can deve
 
 ##Project Setup
 
-* Choose a location for your project. This location can be any directory on your computer. You simply need to know where it is. For greatest ease, your project should be accessible through a web server. The web server you use should allow browser access to your files at URL http://localhost. If you do not have a web server to use, the examples below can use PHP as its own web server for testing purposes.
+* Create a new folder for your project. This folder can be located anywhere on your computer. You simply need to know where it is. For greatest ease, your project should be accessible through a web server. The web server you use should allow browser access to your files at URL http://localhost. If you do not have a web server to use, the examples below can use PHP as its own web server for testing purposes.
 
 * Place the [initial example file]() in your project directory. At this point, you should have file `helloFS.php` in your project directory.
 
