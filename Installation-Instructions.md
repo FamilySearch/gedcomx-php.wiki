@@ -21,13 +21,13 @@ git --version
 
 GEDCOM X PHP uses [composer](https://getcomposer.org) to manage dependencies. These instructions assume that you have installed [Composer globally](https://getcomposer.org/doc/00-intro.md#globally). 
 
-1.  To install, run the following command from the root of your project:
+1.  To activate Composer, run the following command from the root of your project:
 
     ```
     composer require gedcomx/gedcomx-php
     ```
 
-    Alternatively, you can add the following configuration to an existing composer.json file and then run the `composer install` command.
+    Alternatively, you can add the following configuration to an existing composer.json file then run the `composer install` command from your command prompt.
 
     ```json
     {
@@ -37,7 +37,7 @@ GEDCOM X PHP uses [composer](https://getcomposer.org) to manage dependencies. Th
     }
     ```
 
-1. If you are not already using other Composer managed libraries, you add the [Composer Autoloader](https://getcomposer.org/doc/01-basic-usage.md#autoloading) to your project.
+1. If you are not already using other Composer managed libraries, add the [Composer Autoloader](https://getcomposer.org/doc/01-basic-usage.md#autoloading) to your project.
 
     ```php
     require 'vendor/autoload.php';
