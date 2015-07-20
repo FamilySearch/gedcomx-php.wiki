@@ -27,7 +27,7 @@ GEDCOM X PHP uses [composer](https://getcomposer.org) to manage dependencies. Th
     composer require gedcomx/gedcomx-php
     ```
 
-    Alternatively, you can add the following configuration to an existing compser.json file and then run the `composer install` command.
+    Alternatively, you can add the following configuration to an existing composer.json file and then run the `composer install` command.
 
     ```json
     {
@@ -37,13 +37,13 @@ GEDCOM X PHP uses [composer](https://getcomposer.org) to manage dependencies. Th
     }
     ```
 
-2. If you are not already using other Composer managed libraries, you add the [Composer Autoloader](https://getcomposer.org/doc/01-basic-usage.md#autoloading) to your project.
+1. If you are not already using other Composer managed libraries, you add the [Composer Autoloader](https://getcomposer.org/doc/01-basic-usage.md#autoloading) to your project.
 
     ```php
     require 'vendor/autoload.php';
     ```
 
-3. Import desired classes by using the `use` operator:
+1. Import desired classes by using the `use` operator:
 
     ```php
     use Gedcomx\Extensions\FamilySearch\Rs\Client\FamilySearchClient;
