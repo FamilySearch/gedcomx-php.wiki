@@ -2,7 +2,7 @@
 * [[Register as a Partner|Register]]
 
 **Usage Docs (Start Coding)**
-* [[Setup the HelloFS App|Setup]]
+* [[Setup a Usage Workshop Project|Setup]]
 * [[Authenticate]]
 
 **[Sample App]()**
