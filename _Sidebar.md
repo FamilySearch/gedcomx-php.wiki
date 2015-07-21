@@ -1,8 +1,8 @@
-**Get Started (Prerequisites to Coding)**
+**Prerequisites**
 * [[Register as a Partner|Register]]
-
-**Usage Docs (Start Coding)**
 * [[Setup a Workshop Project|Setup]]
+
+**Usage Docs (Tutorials)**
 * [[Authenticate]]
 
 **[Sample App]()**
