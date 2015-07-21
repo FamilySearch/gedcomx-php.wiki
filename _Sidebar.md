@@ -4,5 +4,8 @@
 
 **Usage Docs (Tutorials)**
 * [[Authenticate]]
+* [[Read Person]]
+* [[Read Family]]
+* [[Person Search]]
 
-**[Sample App]()**
+**[Sample App](http://gedcomx-php-sample-app.herokuapp.com/)**
