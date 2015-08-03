@@ -5,6 +5,7 @@
 * [[Setup a Workshop Project|Setup]]
 
 **Usage Docs (Tutorials)**
+* [[SDK Tutorial]]
 * [[Authenticate]]
 * [[Read Person]]
 * [[Read Family]]
