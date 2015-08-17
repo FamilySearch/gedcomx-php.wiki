@@ -3,13 +3,9 @@
 **Prerequisites**
 * [[Register|Register]]
 * [[Install the SDK|Installation]]
-* [[Setup a Workshop Project|Setup]]
 
 **Get Started Coding**
-* [[SDK Tutorial]]
-* [[The Sample App]]
-* [[Read Person]]
-* [[Read Family]]
-* [[Person Search]]
+* [[The SDK Tutorial|Tutorial]]
+* [[The Sample App|sampleapp]]
 
 **[Run the Sample App](http://gedcomx-php-sample-app.herokuapp.com/)**
