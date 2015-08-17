@@ -2,13 +2,15 @@
 
 **Prerequisites**
 * [[Register as a Partner|Register]]
+* [[Create an App Entry|MyApp]]
+* [[Install PHP|InstallPHP]]
 * [[Setup a Workshop Project|Setup]]
 
-**Usage Docs (Tutorials)**
+**Get Started Coding**
 * [[SDK Tutorial]]
-* [[Authenticate]]
+* [[The Sample App]]
 * [[Read Person]]
 * [[Read Family]]
 * [[Person Search]]
 
-**[Sample App](http://gedcomx-php-sample-app.herokuapp.com/)**
+**[Run the Sample App](http://gedcomx-php-sample-app.herokuapp.com/)**
