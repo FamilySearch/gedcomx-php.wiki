@@ -1,8 +1,7 @@
 (Site development in process)
 
 **Prerequisites**
-* [[Register as a Partner|Register]]
-* [[Create an App Entry|MyApp]]
+* [[Register|Register]]
 * [[Install PHP|InstallPHP]]
 * [[Setup a Workshop Project|Setup]]
 
