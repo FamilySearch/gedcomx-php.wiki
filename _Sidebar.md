@@ -2,7 +2,7 @@
 
 **Prerequisites**
 * [[Register|Register]]
-* [[Install PHP|InstallPHP]]
+* [[Install the SDK|Installation]]
 * [[Setup a Workshop Project|Setup]]
 
 **Get Started Coding**
