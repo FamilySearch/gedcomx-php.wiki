@@ -1,6 +1,6 @@
 (Site development in process)
 
-**[[Home]]
+**[[Home]]**
 
 **Tutorial**
 * Step 1: [[Register as a FamilySearch Partner|Register]]
