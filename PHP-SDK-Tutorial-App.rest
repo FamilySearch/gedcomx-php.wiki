@@ -1,4 +1,4 @@
-<html><body> 
+<html><body>
   <head>
     <title>Tutorial: FamilySearch PHP SDK</title>
   </head>
@@ -9,7 +9,6 @@
 	
 <?php
 // *** BEGIN: SETUP  ***************************************************
-
 /* (remove this line)
   // THESE "require" AND "use" COMMANDS ARE REQUIRED FOR THE PHP SDK TO WORK
 require '/vendor/autoload.php';
@@ -37,7 +36,6 @@ if(isset($_SESSION['fs_access_token'])){
 $client = new FamilySearchClient($clientOptions);
 
 */ //(remove this line)
-
 // *** END: SETUP
   
 // *** BEGIN: AUTHENTICATE  ***************************************************
@@ -192,4 +190,3 @@ function printPerson($person){
 
 ?>
 </body></html>
-
