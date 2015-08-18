@@ -3,7 +3,10 @@
     <title>Tutorial: FamilySearch PHP SDK</title>
   </head>
     <h1>Welcome to the Gedcom X PHP SDK tutorial.</h1>
-    <p>To get started you must:<br> 1) Initialize your "app key" and "redirect URI".<br> 2) Authenticate with FamilySearch by logging in as a user.</p>
+    <p>To get started you must:<br> 
+    1) Initialize your "app key" and "redirect URI".<br> 
+    2) Authenticate with FamilySearch by logging in as a user.<br>
+    (Use the sandbox User ID and password given you when you registered as a partner.)</p>
     <h3>(Read and enable the "SETUP" and "AUTHENTICATE" sections in this tutorial.php file then refresh this page. To enable a section, remove the block comment tags /* and */ for the section.)<br>
     </h3>
 	
