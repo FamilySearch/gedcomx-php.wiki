@@ -1,15 +1,33 @@
-The purpose of this document is to help you set up a PHP project so you can develop PHP code that calls FamilySearch resources using the gedcomx-php SDK.
+This tutorial will get you started with using the FamilySearch gedcomx-php SDK.
+Start here and complete each section of this document in sequence.
 
-##Project Setup
+It is required that you complete the prerequisites outlined in previous steps before proceeding with this tutorial.
 
-* Create a new folder for your project. This folder can be located anywhere on your computer. You simply need to know where it is. For greatest ease, your project should be accessible through a web server. The web server you use should allow browser access to your files at URL http://localhost. If you do not have a web server to use, the examples below can use PHP as its own web server for testing purposes.
+##Set Up a Project
 
-* Place the [initial example file]() in your project folder. At this point, you should have file `helloFS.php` in your project directory.
+* Create a new folder for your PHP project. This folder can be located anywhere on your computer. You simply need to know where it is. For greatest ease, your project should be accessible through a web server. The web server you use should allow browser access to your files at URL http://localhost. If you do not have a web server to use, the tutorial app can be run using the internal PHP web server.
 
-## Register Your Callback URL
-Login to the FamilySearch developer site and go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage). Either create an app to obtain an app key or edit an existing app. Add a callback URL that points to your PHP project. 
- * If you know the project URL, the callback URL format is `http://YOURPROJECTURL/helloFS.php`
- * If you do **not** know your callback URL, you can have PHP run its own self-embedded server and use the following URL:
-`http://localhost:5000/helloFS.php`
+* Create a tutorial.php text file in your project folder and copy the entire content of the [tutorial app](https://github.com/FamilySearch/gedcomx-php/wiki/PHP-SDK-Tutorial-App) file into it. At this point, you should have file `tutorial.php` in your project directory.
 
-**NOTE:** Be sure to Save after you Add the URL.
+## Start PHP
+
+Open a console, move to your PHP project folder, and start the PHP server using the following command:
+```
+php -S localhost:5000
+```
+## Run tutorial.php
+From a browser, run the tutorial.php app using the following URL:
+```
+http://localhost:5000/tutorial.php
+```
+## Edit tutorial.php as instructed.
+Open your tutorial.php file in an editor in order to make changes as instructed throughout the tutorial.
+You will need your app key for the first step of the tutorial. You can find your app key on the FamilySearch Developer website on the [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) page.
+
+## The PHP SDK Documentation
+The Client RS namespace documentation contains reference to most of the FamilySearch related methods you use to access data.
+
+For example, to read a person's name, you would go to the Rs/Client namespace. There you will find many person methods, one of which is getPerson(). The response to getPerson() puts you in the person state which has the getDisplayExtension() method. The response to getDisplayExtension() puts you in the Display Properties state which has the method to getName(). 
+
+## What Next?
+You might want to examine the sample app as your next step, or simply get started coding on your own.
