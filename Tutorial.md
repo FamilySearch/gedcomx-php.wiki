@@ -19,9 +19,9 @@ php -S localhost:5000
 ```
 ## Run tutorial.php
 From a browser, run the tutorial.php app using the following URL:
-```
-[](http://localhost:5000/tutorial.php)
-```
+
+[[http://localhost:5000/tutorial.php]]
+
 ## Edit tutorial.php as instructed.
 Open your tutorial.php file in an editor in order to make changes as instructed throughout the tutorial.
 You will need your app key for the first step of the tutorial. You can find your app key on the FamilySearch Developer website on the [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) page.
