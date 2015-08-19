@@ -29,24 +29,22 @@ You will need your app key for the first step of the tutorial. You can find your
 ## Using the PHP SDK Documentation
 To orient you on how to navigate the PHP SDK documentation, it would be helpful to walk you through the process of getting the name of a person in the Family Tree.
 
+**Activity:** Begin in the PHP SDK documentation with the FamilySearchClient and follow the states listed in the following steps and locate the methods. As you go, notice some of the other methods that are available in the various states. To find the FamilySearchClient class go to the Gedcomx\Extensions\FamilySearch\Rs\Client namespace.
+
 ### Instantiating a Client
 1. You must first populate a FamilySearchClient class array with an app key, a redirect URI, and an access token.
-You can see the fields of the array in the FamilySearchClient class _construct method. To find this _construct, go to the Gedcomx\Extensions\FamilySearch\Rs\Client namespace. The FamilySearchClient class contains the _construct method along with other methods.
+The FamilySearchClient class contains the _construct method along with other methods.
 
 2. With the array populated you must use the PHP "new" command to create a FamilySearchClient class instance. This places you in the FamilySearchClient state. You must transition from one "class" state to another in order to initiate the methods that will give you the information you need.
-
-     **Activity** View the FamilySearchClient class in the PHP SDK documentation to see the available methods. 
 
 ### Steps to Authenticate
 1. Use the getOAuth2AuthorizationURI() method to ask the user to login. 
 
-2. Use the authenticateViaOAuth2AuthCode($code)->getAccessToken() getter to retrieve the authorized access token.
+2. Use the authenticateViaOAuth2AuthCode($code) method and the getAccessToken() getter to retrieve the authorized access token.
 
 ### Steps to Get a Name
 
 After authenticating with FamilySearch, the following steps will take you from state to state in order to obtain information about a person you have identified by person ID. In this case we will get the person's name.
-
-**Activity:** Begin in the PHP SDK documentation with the FamilySearchClient state and follow the states listed in the following steps to locate the methods. As you go, notice some of the other methods that are available in the various states.
 
 1. Use the familytree() method to transition to the FamilyTreeCollectionState.
 
