@@ -7,35 +7,34 @@ It is required that you complete the prerequisites outlined in previous steps be
 
 * Create a new folder for your PHP project. This folder can be located anywhere on your computer. You simply need to know where it is. For greatest ease, your project should be accessible through a web server. The web server you use should allow browser access to your files at URL http://localhost. If you do not have a web server to use, the tutorial app can be run using the internal PHP web server.
 
-* Download the tutorial.php [gist file](https://gist.github.com/marshalldan/19a513a42361c6ec2b0f) and put a copy in your project folder.
+* Download or copy the tutorial.php [gist file](https://gist.github.com/marshalldan/19a513a42361c6ec2b0f) into your project folder.
 
-* Create a tutorial.php text file in your project folder and copy the entire content of the [tutorial app](https://github.com/FamilySearch/gedcomx-php/wiki/PHP-SDK-Tutorial-App) file into it. At this point, you should have file `tutorial.php` in your project directory.
+## Start the PHP Server
 
-## Start PHP
-
-Open a console, move to your PHP project folder, and start the PHP server using the following command:
+If you want to use the PHP server for testing, open a console, move to your PHP project folder, and enter the following command:
 ```
 php -S localhost:5000
 ```
-## Run tutorial.php
-From a browser, run the tutorial.php app using the following URL:
+## Run and Edit tutorial.php
+
+To complete the tutorial you will need to alternate between running and editing the tutorial.php file.
+
+* From a browser, run the tutorial.php app using the following URL and follow the on-screen instructions:
 
 [[http://localhost:5000/tutorial.php]]
 
-## Edit tutorial.php as instructed.
-Open your tutorial.php file in an editor in order to make changes as instructed throughout the tutorial.
-You will need your app key for the first step of the tutorial. You can find your app key on the FamilySearch Developer website on the [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) page.
+* You will need your app key for the first step of the tutorial. You can find your app key on the FamilySearch Developer website on the [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) page.
 
 ## Using the PHP SDK Documentation
 To orient you on how to navigate the PHP SDK documentation, it would be helpful to walk you through the process of getting the name of a person in the Family Tree.
 
-**Activity:** Begin in the PHP SDK documentation with the FamilySearchClient and follow the states listed in the following steps and locate the methods. As you go, notice some of the other methods that are available in the various states. To find the FamilySearchClient class go to the Gedcomx\Extensions\FamilySearch\Rs\Client namespace.
+**Activity:** Begin in the PHP SDK documentation with the FamilySearchClient class and follow the states listed in the following steps and locate the methods. As you go, notice some of the other methods that are available in the various states. To find the FamilySearchClient class go to the Gedcomx\Extensions\FamilySearch\Rs\Client namespace.
 
 ### Instantiating a Client
 1. You must first populate a FamilySearchClient class array with an app key, a redirect URI, and an access token.
-The FamilySearchClient class contains the _construct method along with other methods.
+The FamilySearchClient class contains the _construct method along with other methods. Can you find the array in the documentation?
 
-2. With the array populated you must use the PHP "new" command to create a FamilySearchClient class instance. This places you in the FamilySearchClient state. You must transition from one "class" state to another in order to initiate the methods that will give you the information you need.
+2. With the array populated you must use the PHP "new" command to create a FamilySearchClient class instance. This places you in the FamilySearchClient state. You must transition from one "class" state to another in order to get the information you need.
 
 ### Steps to Authenticate
 1. Use the getOAuth2AuthorizationURI() method to ask the user to login. 
@@ -44,7 +43,7 @@ The FamilySearchClient class contains the _construct method along with other met
 
 ### Steps to Get a Name
 
-After authenticating with FamilySearch, the following steps will take you from state to state in order to obtain information about a person you have identified by person ID. In this case we will get the person's name.
+After authenticating with FamilySearch, the following steps will transition you from state to state in order to obtain information about a person you have identified by person ID. In this case we will get the person's name.
 
 1. Use the familytree() method to transition to the FamilyTreeCollectionState.
 
