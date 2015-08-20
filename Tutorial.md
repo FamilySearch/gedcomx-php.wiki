@@ -53,7 +53,7 @@ After authenticating with FamilySearch, the following steps will transition you 
 
 4. Use the getDisplayExtension() method to retrieve the DisplayProperties.
 
-5. Get the person's name using the getName() getter.
+5. Get the person's name from the DisplayProperties by using the getName() getter.
 
 ## What Next?
 You might want to examine the sample app as your next step, or simply get started coding on your own.
