@@ -3,7 +3,9 @@
 **Tutorial**
 * Step 1: [[Register|Register]]
 * Step 2: [[Install the PHP SDK|Installation]]
-* Step 3: [[Complete the PHP SDK Tutorial|Tutorial]]
+* Step 3: [[Initializing Your Code|Initialize Code]]
+* Step 4: [[Run the Tutorial App|Tutorial]]
+* Step 5: [[Use the SDK Documentation|SDK Doc]]
 
 **Sample App**
 * [Run the Sample App](http://gedcomx-php-sample-app.herokuapp.com/)
