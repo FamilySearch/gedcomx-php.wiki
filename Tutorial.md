@@ -1,7 +1,7 @@
 This tutorial will get you started with using the FamilySearch gedcomx-php SDK.
 Start here and complete each section of this document in sequence.
 
-It is required that you complete the prerequisites outlined in previous steps before proceeding with this tutorial.
+It is required that you complete the prerequisites outlined in previous steps before proceeding.
 
 ##Set Up a Project
 
