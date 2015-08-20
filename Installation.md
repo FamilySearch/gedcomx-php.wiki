@@ -21,15 +21,17 @@ git --version
 
 ## Installation Steps
 
-The gedcomx-php SDK uses [composer](https://getcomposer.org) to manage dependencies. These instructions assume that you have installed [Composer globally](https://getcomposer.org/doc/00-intro.md#globally). 
+The gedcomx-php SDK uses [composer](https://getcomposer.org) to manage dependencies. These instructions assume that you have installed [Composer globally](https://getcomposer.org/doc/00-intro.md#globally).
 
-1.  To activate Composer, run the following command from the root of your project:
+**NOTE:** You only need to install the PHP SDK one time for each PHP project you set up. 
+
+* To activate Composer, run the following command from the root of your project:
 
     ```
     composer require gedcomx/gedcomx-php
     ```
 
-    Alternatively, you can add the following configuration to an existing composer.json file then run the `composer install` command from your command prompt.
+* Alternatively, you can add the following configuration to an existing composer.json file then run the `composer install` command from your command prompt.
 
     ```json
     {
@@ -38,16 +40,3 @@ The gedcomx-php SDK uses [composer](https://getcomposer.org) to manage dependenc
         }
     }
     ```
-
-2. If you are not already using other Composer managed libraries, add the [Composer Autoloader](https://getcomposer.org/doc/01-basic-usage.md#autoloading) to your project.
-
-    ```php
-    require 'vendor/autoload.php';
-    ```
-
-3. Import desired classes by using the `use` operator:
-
-    ```php
-    use Gedcomx\Extensions\FamilySearch\Rs\Client\FamilySearchClient;
-    ```
-    **Note:** You must first instantiate a FamilySearch client with an access token before initiating any FamilySearch API access. See the [session setup code](https://github.com/FamilySearch/gedcomx-php-sample-app/blob/master/src/includes/setup.php).
