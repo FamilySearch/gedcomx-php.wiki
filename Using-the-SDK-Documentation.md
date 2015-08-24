@@ -15,18 +15,16 @@ The FamilySearchClient class contains the _construct method along with other met
 
 ### Steps to Get a Name
 
-After authenticating with FamilySearch, the following steps will transition you from state to state in order to obtain information about a person you have identified by person ID.
+After authenticating with FamilySearch, the following steps will transition your state from one class to another in order to get the name of a person you have identified by person ID.
 
-To follow these steps in the documentation, click the link to the state being transitioned to.
+To follow these steps in the documentation, find the method then click the link to the state being transitioned to.
 
-1. Use the familytree() method to transition to the FamilyTreeCollectionState.
+1. Use the familytree() method to transition to the FamilyTreeCollectionState class.
+2. Use the readPersonById() method to transition to the FamilyTreePersonState class.  
 
-2. Use the readPersonById() method to transition to the FamilyTreePersonState.  
+  The FamilyTreePersonState inherits the getPerson() method from the PersonState class. See the "Methods inherited from Gedcomx\Rs\Client\PersonState" heading and click the link to see the PersonState class and its methods.
 
-3. Use the getPerson() method to transition to the Person state. 
-
-  The FamilyTreePersonState inherits the getPerson() method from the PersonState. See the "Methods inherited from Gedcomx\Rs\Client\PersonState" heading and click the link to see the PersonState class and its methods.
-
+3. Use the getPerson() method to transition to the Person class. 
 4. Use the getDisplayExtension() method to transition to the DisplayProperties state.
 
     The DisplayProperties state is where you can get (or set) the person's information.
