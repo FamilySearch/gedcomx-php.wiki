@@ -4,14 +4,11 @@ This wiki will help get you started using the FamilySearch gedcomx-php software 
 
 **The Tutorial**
 
-The tutorial gives you a very simple no frills look at how to authenticate with FamilySearch and read information using SDK calls.
+The tutorial gives you a very simple, no frills, step by step look at how to authenticate with FamilySearch and read information using the GedcomX PHP SDK calls.
 
 **The Sample App**
 
-The sample app is structured a bit more like an app. If you would rather just jump right in on your own without going through the tutorial, the sample app has everything you need to help you get going. 
-
-You can run the [sample app](http://gedcomx-php-sample-app.herokuapp.com/) or go to the [sample app Github project](https://github.com/FamilySearch/gedcomx-php-sample-app).
+The sample app is structured a bit more like an app. If you would rather jump in on your own without going through the tutorial, the sample app has everything you need to help you get going. You can run the sample app or go to the sample app Github project.
 
 **Documentation**
-* The gedcomx-php SDK has its own [documentation](http://familysearch.github.io/gedcomx-php/).
-* There are also some [FamilySearch Developer Guides](https://familysearch.org/developers/docs/guides) on the FamilySearch Developer website.
+The GedcomX PHP SDK has its own documentation. There are also some FamilySearch Developer Guides on the FamilySearch Developer website to help with your programming efforts.
