@@ -1,6 +1,6 @@
 To orient you on how to navigate the PHP SDK documentation, it would be helpful to follow the documentation through the steps of getting the name of a person in the Family Tree.
 
-**Activity:** Open the [PHP SDK documentation](http://familysearch.github.io/gedcomx-php/) and enter FamilySearchClient in the Search box to find the FamilySearchClient class. From there follow the states listed in the following steps and locate the methods in the documentation. As you go, notice some of the other methods that are available in the various states. You can also examine tutorial.php or the sample app code to see how to code the methods.
+**Activity:** Open the [PHP SDK documentation](http://familysearch.github.io/gedcomx-php/) and enter FamilySearchClient in the Search box to find and display the FamilySearchClient class. From there follow the states listed in the following steps and locate the methods in the documentation. As you go, notice some of the other methods that are available in the various states. You can also examine tutorial.php or the sample app code to see how to code the methods.
 
 ### Steps to Instantiate a Client
 1. You must first populate a FamilySearchClient class array with an app key, a redirect URI, and an access token.
