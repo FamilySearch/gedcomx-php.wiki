@@ -24,7 +24,8 @@ To follow these steps in the documentation, click the link to the state being tr
 2. Use the readPersonById() method to transition to the FamilyTreePersonState.  
 
 3. Use the getPerson() method to transition to the Person state. 
-    The FamilyTreePersonState inherits the getPerson() method from the PersonState. See the "Methods inherited from Gedcomx\Rs\Client\PersonState" heading and click the link to see the PersonState class and its methods.
+
+  The FamilyTreePersonState inherits the getPerson() method from the PersonState. See the "Methods inherited from Gedcomx\Rs\Client\PersonState" heading and click the link to see the PersonState class and its methods.
 
 4. Use the getDisplayExtension() method to transition to the DisplayProperties state.
 
