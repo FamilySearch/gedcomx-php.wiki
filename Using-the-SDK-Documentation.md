@@ -4,7 +4,7 @@ To orient you on how to navigate the PHP SDK documentation, it would be helpful 
 
 ### Steps to Instantiate a Client
 1. You must first populate a FamilySearchClient class array with an app key, a redirect URI, and an access token.
-The FamilySearchClient class contains the _construct method along with other methods. Examine the structure of the _construct array in the documentation?
+The FamilySearchClient class contains the _construct method along with other methods.  Click 'public' and '_construct' to examine the structure of the _construct array in the documentation.
 
 2. With the array populated you must use the PHP "new" command to create a FamilySearchClient class instance (see the tutorial.php file to see how this is done). This places you in the FamilySearchClient state. You must transition from one "class" state to another by executing methods that are in the current state.
 
