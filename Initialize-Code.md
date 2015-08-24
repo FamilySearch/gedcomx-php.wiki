@@ -1,4 +1,4 @@
-Your code must be initialized in order to access the PHP SDK library as follows:
+Your code must be initialized in order to access the gedcomx-php SDK library as follows:
 
 * If you are not already using other Composer managed libraries, add the [Composer Autoloader](https://getcomposer.org/doc/01-basic-usage.md#autoloading) to your project. Add the following line to your code.
 
