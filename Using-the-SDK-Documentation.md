@@ -22,12 +22,12 @@ To follow these steps in the documentation, find the method then click the link 
 1. Use the familytree() method to transition to the FamilyTreeCollectionState class.
 2. Use the readPersonById() method to transition to the FamilyTreePersonState class.  
 
-  The FamilyTreePersonState inherits the getPerson() method from the PersonState class. See the "Methods inherited from Gedcomx\Rs\Client\PersonState" heading and click the link to see the PersonState class and its methods.
+  The FamilyTreePersonState class inherits the getPerson() method from the PersonState class. See the "Methods inherited from Gedcomx\Rs\Client\PersonState" heading and click the link to see the PersonState class and its methods.
 
 3. Use the getPerson() method to transition to the Person class. 
-4. Use the getDisplayExtension() method to transition to the DisplayProperties state.
+4. Use the getDisplayExtension() method to transition to the DisplayProperties class.
 
-    The DisplayProperties state is where you can get (or set) the person's information.
+    The DisplayProperties class is where you can get (or set) a person's information.
 
 5. Use the getName() method (getter) to get the person's name.
 
