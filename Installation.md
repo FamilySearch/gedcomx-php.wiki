@@ -23,9 +23,9 @@ git --version
 
 The gedcomx-php SDK uses [composer](https://getcomposer.org) to manage dependencies. These instructions assume that you have installed [Composer globally](https://getcomposer.org/doc/00-intro.md#globally).
 
-**NOTE:** You only need to install the PHP SDK one time for each PHP project you set up. 
+**NOTE:** You only need to install the SDK one time for each PHP project you set up. 
 
-* To activate Composer and install the GedcomX PHP SDK library, run the following command from the root of your project:
+* To activate Composer and install the gedcomx-php SDK library, run the following command from the root of your project:
 
     ```
     composer require gedcomx/gedcomx-php
