@@ -27,7 +27,8 @@ To follow these steps in the documentation, click the link to the state being tr
   The FamilyTreePersonState inherits the getPerson() method from the PersonState. See the "Methods inherited from Gedcomx\Rs\Client\PersonState" heading and click the link to see the PersonState class and its methods.
 
 4. Use the getDisplayExtension() method to transition to the DisplayProperties state.
-The DisplayProperties state is where you can get (or set) the person's information.
+
+    The DisplayProperties state is where you can get (or set) the person's information.
 
 5. Use the getName() method (getter) to get the person's name.
 
