@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-Prior to installing the gedcomx-php SDK you must install the following components.
+Prior to installing the GedcomX PHP SDK you must install the following components.
 
 * [PHP 5.4+](http://php.net/manual/en/install.php) (The language of this SDK)
   * *You can install PHP using pre-built environments such as [WAMP Server](http://www.wampserver.com/) (Windows), [XAMPP](https://www.apachefriends.org/) (Windows), [MAMP](https://www.mamp.info/) (OS X), or [Vagrant](http://vagrantup.com/) (Any OS).*
@@ -21,7 +21,7 @@ git --version
 
 ## Installation Steps
 
-The gedcomx-php SDK uses [composer](https://getcomposer.org) to manage dependencies. These instructions assume that you have installed [Composer globally](https://getcomposer.org/doc/00-intro.md#globally).
+The GedcomX PHP SDK uses [composer](https://getcomposer.org) to manage dependencies. These instructions assume that you have installed [Composer globally](https://getcomposer.org/doc/00-intro.md#globally).
 
 **NOTE:** You only need to install the SDK one time for each PHP project you set up. 
 
