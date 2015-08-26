@@ -9,9 +9,9 @@ The FamilySearchClient class contains the _construct method along with other met
 2. With the array populated you must use the PHP "new" command to create a FamilySearchClient class instance (see the [tutorial.php](https://gist.github.com/marshalldan/19a513a42361c6ec2b0f) file to see how this is done). This places you in the FamilySearchClient class state. You must transition your state from one class to another by executing methods that are in the current class.
 
 ### Steps to Authenticate
-1. Examine the getOAuth2AuthorizationURI() method to familiarize yourself with its parameters and return value. This method directs the user to the FamilySearch login page. 
+1. Examine the getOAuth2AuthorizationURI() method to familiarize yourself with its parameters and return value. This method directs the user to the FamilySearch login page and returns an authorization code. 
 
-2. Examine the authenticateViaOAuth2AuthCode($code) method and the getAccessToken() getter method to familiarize yourself with how to obtain authentication. This method retrieves the authorized access token.
+2. Examine the authenticateViaOAuth2AuthCode($code) method and the getAccessToken() getter method to familiarize yourself with how to obtain authentication. This method retrieves the authenticated access token.
 
 ### Steps to Get a Name
 
