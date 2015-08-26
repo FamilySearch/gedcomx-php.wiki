@@ -29,7 +29,7 @@ To follow these steps in the documentation, find the method then click the link 
 
     The DisplayProperties class is where you can get (or set) a person's information.
 
-5. Use the getName() method (getter) to get the person's name.
+5. Use the getName() method getter to get the person's name.
 
 ## What Next?
 You might want to examine the sample app as your next step, or simply get started coding on your own.
