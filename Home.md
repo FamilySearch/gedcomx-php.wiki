@@ -1,6 +1,6 @@
 #Welcome to the FamilySearch gedcomx-php SDK Wiki!
 
-This wiki will help get you started using the FamilySearch gedcomx-php software development kit (SDK) to develop FamilySearch Certified apps.
+This wiki will help get you started using the FamilySearch gedcomx-php software development kit (SDK) to develop FamilySearch certified apps.
 
 **The Tutorial**
 
