@@ -7,7 +7,7 @@ Start here and complete the activities in this document in sequence.
 
 * Create a new folder for your PHP project. This folder can be located anywhere on your computer. You simply need to know where it is. For greatest ease, your project should be accessible through a web server. The web server you use should allow browser access to your files at URL http://localhost. If you do not have a web server to use, the tutorial app can be run using the internal PHP web server.
 
-* Download or copy the tutorial.php [gist file](https://gist.github.com/marshalldan/19a513a42361c6ec2b0f) into your project folder.
+* Download or copy the tutorial.php [gist file](https://gist.github.com/fsdevsupport/e2771a43dfdf43d0f746) into your project folder.
 
 ## Start the Internal PHP Web Server
 
