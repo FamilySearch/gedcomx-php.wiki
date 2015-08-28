@@ -9,7 +9,7 @@ Start here and complete the activities in this document in sequence.
 
 * Download or copy the tutorial.php [gist file](https://gist.github.com/marshalldan/19a513a42361c6ec2b0f) into your project folder.
 
-## Start the PHP Server
+## Start the Internal PHP Web Server
 
 If you want to use the PHP server for testing, open a console, move to your PHP project folder, and enter the following command:
 ```
