@@ -11,4 +11,4 @@ Your code must be initialized in order to access the gedcomx-php SDK library as 
     ```php
     use Gedcomx\Extensions\FamilySearch\Rs\Client\FamilySearchClient;
     ```
-*  Instantiate a FamilySearch client with an access token before initiating any FamilySearch API access. See tutorial.php or the sample app [session setup code](https://github.com/FamilySearch/gedcomx-php-sample-app/blob/master/src/includes/setup.php) to see examples of how this set up is done.
+*  Instantiate a FamilySearch client with an access token before initiating any FamilySearch API access. See tutorial.php or the sample app [session setup code](https://github.com/FamilySearch/gedcomx-php-sample-app/blob/master/src/includes/setup.php) to see examples of how this initial set up is done.
