@@ -1,1 +1,0 @@
-The [gedcomx-php-sample-app](https://github.com/FamilySearch/gedcomx-php-sample-app) Github project demonstrates basic functionality and usage of the gedcomx-php SDK. You can [run the app](http://gedcomx-php-sample-app.herokuapp.com) to see it in action.
