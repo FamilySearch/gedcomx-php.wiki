@@ -2,18 +2,18 @@ To orient you on how to navigate the gedcomx-php SDK documentation, it would be 
 
 **Activity:** Open the [gedcomx-php SDK documentation](http://familysearch.github.io/gedcomx-php/) and enter FamilySearchClient in the Search box to find and display the FamilySearchClient class. From there follow the state transitions listed in the following bullet items and locate the methods in the documentation. As you go, notice some of the other methods that are available in the various classes. You can also examine tutorial.php or the sample app code to see how to code the methods.
 
-### Steps to Instantiate a Client
+### Instantiate a Client
 * You must first populate a FamilySearchClient class array with an app key, a redirect URI, and an access token.
 The FamilySearchClient class contains the _construct method along with other methods.  Click 'public' and '_construct' to examine the structure of the _construct array in the documentation.
 
   With the array populated you must use the PHP "new" command to create a FamilySearchClient class instance (see the [tutorial.php](https://gist.github.com/marshalldan/19a513a42361c6ec2b0f) file to see how this is done). This places you in the FamilySearchClient class state. You must transition your state from one class to another by executing methods that are in the current class.
 
-### Steps to Authenticate
+### Authenticate
 * Examine the getOAuth2AuthorizationURI() method to familiarize yourself with its parameters and return value. This method directs the user to the FamilySearch login page and returns an authorization code. 
 
 * Examine the authenticateViaOAuth2AuthCode($code) method and the getAccessToken() getter method to familiarize yourself with how to obtain authentication. This method retrieves the authenticated access token.
 
-### Steps to Get a Name
+### Get a Person's Name
 
 After authenticating with FamilySearch, the following steps will transition your state from one class to another in order to get the name of a person you have identified by person ID.
 
