@@ -1,6 +1,6 @@
 Your code must be initialized in order to access the gedcomx-php SDK library as follows:
 
-* If you are not already using other Composer managed libraries, you must add the [Composer Autoloader](https://getcomposer.org/doc/01-basic-usage.md#autoloading) to your project. The following line is already in tutorial.php to show how this is done.
+* You must add the [Composer Autoloader](https://getcomposer.org/doc/01-basic-usage.md#autoloading) to your project ff you are not already using other Composer managed libraries. The following line is already in tutorial.php to show how this is done.
 
     ```php
     require 'vendor/autoload.php';
