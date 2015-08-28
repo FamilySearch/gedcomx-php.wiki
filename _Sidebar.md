@@ -4,7 +4,7 @@
 * Step 1: [[Register|Register]]
 * Step 2: [[Install the PHP SDK|Installation]]
 * Step 3: [[Initialize Your Code|Initialize Code]]
-* Step 4: [[Run the tutorial.php|Tutorial]]
+* Step 4: [[Run tutorial.php|Tutorial]]
 * Step 5: [[Use the SDK Documentation|Using the SDK Documentation]]
 
 **Sample App**
