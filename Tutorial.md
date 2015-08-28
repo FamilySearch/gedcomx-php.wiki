@@ -21,6 +21,8 @@ To complete the tutorial you will need to alternate between running and editing 
 
 * You will need your app key for the first step of the tutorial. You can find your app key on the FamilySearch Developer website on the [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) page.
 
+* Open your project copy of tutorial.php in an editor.
+
 * From a browser, run the tutorial.php app using the following URL and follow the on-screen instructions:
 
 [[http://localhost:5000/tutorial.php]]
