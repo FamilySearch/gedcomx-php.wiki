@@ -40,4 +40,4 @@ The GedcomX PHP SDK uses [composer](https://getcomposer.org) to manage dependenc
         }
     }
     ```
-### Proceed to [Step 3](https://github.com/FamilySearch/gedcomx-php/wiki/Tutorial) of the tutorial.
+## (Proceed to [Step 3](https://github.com/FamilySearch/gedcomx-php/wiki/Tutorial) of the tutorial.)
