@@ -12,3 +12,5 @@ Go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) on the Fa
 `http://localhost:5000/tutorial.php`
 
 **NOTE:** Refresh your screen to display the app key if it has not yet appeared on your screen, then be sure to **Save Changes**.
+
+## Proceed to [Step 2](https://github.com/FamilySearch/gedcomx-php/wiki/Installation) of the tutorial
