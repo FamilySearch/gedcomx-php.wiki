@@ -1,4 +1,4 @@
-#Installing the gedcomx-php SDK
+#Step 2: Install the gedcomx-php SDK
 
 ## Prerequisites
 
@@ -40,3 +40,4 @@ The GedcomX PHP SDK uses [composer](https://getcomposer.org) to manage dependenc
         }
     }
     ```
+### Proceed to [Step 3](https://github.com/FamilySearch/gedcomx-php/wiki/Tutorial) of the tutorial.
