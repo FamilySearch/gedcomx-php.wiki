@@ -8,7 +8,7 @@ Follow these instructions to register yourself with FamilySearch as a partner de
 ## App Creation
 You must create your app and assign it a redirect URI on FamilySearch. When your app is created an app key is assigned to it.
 
-Go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) on the FamilySearch Developer site. Create an app and add a redirect URI. The redirect URI is your web-accessible project URI.
+* Go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) on the FamilySearch Developer site. Create an app and add a redirect URI. The redirect URI is your web-accessible project URI.
  * If you know your project URI, the format for the redirect URI is `http://YOURPROJECTURI/tutorial.php`
  * If you do **not** know your project URI, you can have PHP run its own self-embedded server and use the following redirect URI:
 `http://localhost:5000/tutorial.php`
