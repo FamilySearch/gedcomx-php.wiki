@@ -1,3 +1,5 @@
+# Step 4: Use the PHP SDK Documentation
+
 To orient you on how to navigate the gedcomx-php SDK documentation, follow the documentation through the following steps of getting the name of a person in the Family Tree.
 
 1. Open the [gedcomx-php SDK documentation](http://familysearch.github.io/gedcomx-php/) documentation. 
