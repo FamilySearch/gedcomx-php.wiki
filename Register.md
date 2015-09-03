@@ -11,4 +11,4 @@ Go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) on the Fa
  * If you do **not** know your project URI, you can have PHP run its own self-embedded server and use the following redirect URI:
 `http://localhost:5000/tutorial.php`
 
-**NOTE:** Be sure to **Save** after you Add the redirect URI.
+**NOTE:** Refresh your screen to display the app key if it has not yet appeared on your screen, then be sure to **Save Changes**.
