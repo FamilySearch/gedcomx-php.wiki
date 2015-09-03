@@ -1,3 +1,5 @@
+# Step 1: Register Your Account and App
+
 Follow these instructions to register yourself with FamilySearch as a partner developer, and to create your app in FamilySearch.
 
 ## Partner Registration
