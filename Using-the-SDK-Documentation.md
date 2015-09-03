@@ -30,4 +30,4 @@ To orient you on how to navigate the gedcomx-php SDK documentation, follow the d
 13. Use the getName() method getter to get the person's name.
 
 ## What Next?
-You might want to examine the sample app as your next step, or simply get started coding on your own.
+You might want to [examine](https://github.com/FamilySearch/gedcomx-php/wiki/Using-the-SDK-Documentation) or [run](http://gedcomx-php-sample-app.herokuapp.com/) the sample app as your next step, or simply get started coding on your own.
