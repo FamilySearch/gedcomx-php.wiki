@@ -13,6 +13,6 @@ You must create your app and assign it a redirect URI on FamilySearch. When your
  * If you know your project URI, the format for the redirect URI is `http://YOURPROJECTURI/tutorial.php`
  * If you do **not** know your project URI, you can have PHP run its own self-embedded server and use the following redirect URI:
 `http://localhost:5000/tutorial.php`
-* **NOTE:** Refresh your screen to display the app key if it has not yet appeared on your screen, then be sure to **Save Changes**.
+* **NOTE:** Be sure to **Save Changes** after your app key appears on the screen. Refresh your "My Apps" screen to display the app key if it has not yet appeared.
 
 ## (Proceed to [Step 2](https://github.com/FamilySearch/gedcomx-php/wiki/Installation) of the tutorial.)
