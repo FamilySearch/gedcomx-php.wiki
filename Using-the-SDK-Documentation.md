@@ -6,16 +6,16 @@ To orient you on how to navigate the gedcomx-php SDK documentation, follow the d
 
 2. Move to the  [Gedcomx\Extensions\FamilySearch\Rs\Client](http://familysearch.github.io/gedcomx-php/namespace-Gedcomx.Extensions.FamilySearch.Rs.Client.html) Namespace.
 
-3. In the Classes Summary list, click the FamilySearchClient link to show the FamilySearchClient class details.
+3. In the Classes Summary list, click the FamilySearchClient link to show the FamilySearchClient class details. Take a look at the following methods:
 
-4. Familiarize yourself with the content of the ***_construct*** method by clicking the associated links.
-  This is where you put your app key, a redirect URI, and access token.
+ * Familiarize yourself with the content of the ***_construct*** method by clicking the associated links.
+  This is where you put your app key, a redirect URI, and access token. For an example, see the $clientOptions array in the Setup section of the [tutorial.php](https://gist.github.com/marshalldan/19a513a42361c6ec2b0f) file.
 
-5. Examine the getOAuth2AuthorizationURI() method to familiarize yourself with its parameters and return value. This method directs the user to the FamilySearch login page and returns an authorization code. 
+ * Examine the getOAuth2AuthorizationURI() method to familiarize yourself with its parameters and return value. This method directs the user to the FamilySearch login page and returns an authorization code. 
 
-7. Examine the authenticateViaOAuth2AuthCode($code) method and the getAccessToken() getter method to familiarize yourself with how to obtain authentication. See the setup portion of the [tutorial.php](https://gist.github.com/marshalldan/19a513a42361c6ec2b0f) file. This is how to get an authenticated access token.
+ * Examine the authenticateViaOAuth2AuthCode($code) method and the getAccessToken() getter method to familiarize yourself with how to obtain authentication. This is how to get an authenticated access token.
 
-8. When you use the familytree() method it transitions you to the FamilyTreeCollectionState class state. Click the link in the left side of the Methods summary of the familytree() method to open the page for the FamilyTreeCollectionState class.
+4. Click the link in the left side of the familytree() Methods summary to open the page for the FamilyTreeCollectionState class. When you use the familytree() method it transitions you to the FamilyTreeCollectionState class state. 
 
 9. Click the link in the left side of the Methods summary of the readPersonById() method to open the FamilyTreePersonState class page.
 
