@@ -2,7 +2,7 @@
 
 This wiki will help get you started using the FamilySearch gedcomx-php software development kit (SDK) to develop FamilySearch certified apps.
 
-See the following menu topcis in the navigation menu to the right.
+See the following menu topics in the navigation menu to the right.
 
 * **Tutorial** gives you a very simple, no frills, step by step look at how to authenticate with FamilySearch and read information using the GedcomX PHP SDK calls.
 
