@@ -17,17 +17,17 @@ To orient you on how to navigate the gedcomx-php SDK documentation, follow the d
 
 4. Click the link in the left side of the familytree() Methods summary to open the page for the FamilyTreeCollectionState class. When you use the familytree() method it transitions you to the FamilyTreeCollectionState class state. 
 
-9. Click the link in the left side of the Methods summary of the readPersonById() method to open the FamilyTreePersonState class page.
+5. Click the link in the left side of the readPersonById() Methods summary to open the FamilyTreePersonState class page.
 
-10. The FamilyTreePersonState class inherits the getPerson() method from the PersonState class. See the "Methods inherited from Gedcomx\Rs\Client\PersonState" heading toward the bottom of the page and click the getPerson() link to see the PersonState class and its methods.
+6. See the "Methods inherited from Gedcomx\Rs\Client\PersonState" heading toward the bottom of the page and click the getPerson() link to see the PersonState class and its methods. The FamilyTreePersonState class inherits the getPerson() method from the PersonState class. 
 
-11. Click the link in the left side of the Methods summary of the getPerson() method to see the Person class. 
+7. Click the link in the left side of the getPerson() Methods summary to see the Person class. 
 
-12. Click the link in the left side of the Methods summary of the getDisplayExtension() method to see the DisplayProperties class.
+8. Click the link in the left side of the getDisplayExtension() Methods summary see the DisplayProperties class.
 
-    The DisplayProperties class is where you can get (or set) a person's information.
+    **The DisplayProperties class is where you can get (or set) a person's information.**
 
-13. Use the getName() method getter to get the person's name.
+13. The getName() method getter is used to get the person's name.
 
 ## What Next?
 You might want to [examine](https://github.com/FamilySearch/gedcomx-php-sample-app) or [run](http://gedcomx-php-sample-app.herokuapp.com/) the sample app as your next step, or simply get started coding on your own.
