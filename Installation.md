@@ -32,13 +32,13 @@ The GedcomX PHP SDK uses [composer](https://getcomposer.org) to manage dependenc
 
 To activate Composer and install the gedcomx-php SDK library, do **one** of the following steps:
 
-* Run the following command in a command prompt from the root of your project:
+* Run the following command at a command prompt from the root of your project:
 
     ```
     composer require gedcomx/gedcomx-php
     ```
 
-* Add the following configuration to your composer.json file then run the `composer install` command from your command prompt.
+* Add the following configuration to your composer.json file then run the `composer install` command at your command prompt.
 
     ```json
     {
