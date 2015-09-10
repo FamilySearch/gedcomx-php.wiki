@@ -27,6 +27,6 @@ To complete the tutorial you will need to alternate between running and editing 
 
 * From a browser, run the tutorial.php app using the following URL and follow the on-screen instructions:
 
-[[http://localhost:5000/tutorial.php]]
+[[http://localhost:8080/tutorial.php]]
 
 ## (Proceed to [Step 4](https://github.com/FamilySearch/gedcomx-php/wiki/Using-the-SDK-Documentation) if Desired.)
