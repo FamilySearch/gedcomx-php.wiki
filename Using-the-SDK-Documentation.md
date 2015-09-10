@@ -1,6 +1,6 @@
 # Step 4: Use the PHP SDK Documentation
 
-To orient you on how to navigate the gedcomx-php SDK documentation, the following steps walk you through the methods used in the [tutorial.php](https://gist.github.com/marshalldan/19a513a42361c6ec2b0f) file to get the name of a person in the Family Tree.
+To orient you on how to navigate the gedcomx-php SDK documentation, the following steps walk you through the methods used in the [tutorial.php](https://gist.github.com/fsdevsupport/e2771a43dfdf43d0f746) file to get the name of a person in the Family Tree.
 
 1. Open the [gedcomx-php SDK documentation](http://familysearch.github.io/gedcomx-php/) documentation. 
 
@@ -9,7 +9,7 @@ To orient you on how to navigate the gedcomx-php SDK documentation, the followin
 3. In the Classes Summary list, click the **FamilySearchClient** link to show the FamilySearchClient class details. Take a look at the following methods:
 
  * Familiarize yourself with the content of the ***_construct*** array method by clicking the associated links.
-  This is where you put your app key, a redirect URI, and access token. For an example, see the $clientOptions array in the Setup section of the [tutorial.php](https://gist.github.com/marshalldan/19a513a42361c6ec2b0f) file.
+  This is where you put your app key, a redirect URI, and access token. For an example, see the $clientOptions array in the Setup section of the [tutorial.php](https://gist.github.com/fsdevsupport/e2771a43dfdf43d0f746) file.
 
  * Examine the **getOAuth2AuthorizationURI()** method to familiarize yourself with its parameters and return value. This method directs the user to the FamilySearch login page and returns an authorization code. 
 
