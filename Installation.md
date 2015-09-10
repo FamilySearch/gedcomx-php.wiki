@@ -4,13 +4,18 @@
 
 Prior to installing the GedcomX PHP SDK you must install the following components.
 
-* [PHP 5.4+](http://php.net/manual/en/install.php) (The language of this SDK)
+* [PHP 5.5+](http://php.net/manual/en/install.php) (The language of this SDK)
   * *You can install PHP using pre-built environments such as [WAMP Server](http://www.wampserver.com/) (Windows), [XAMPP](https://www.apachefriends.org/) (Windows), [MAMP](https://www.mamp.info/en/) (OS X), or [Vagrant](http://vagrantup.com/) (Any OS).*
 
 * [Git](http://git-scm.com/downloads) (Versioning system for coding)
 * [Composer](https://getcomposer.org/doc/00-intro.md) (PHP Packages Manager)
 
-**Note:** Mac developers might need to install the Xcode developer tools as part of this process. Also, Mac developers may need to set `date.timezone = "America/Denver"` in /etc/php.ini to avoid seeing errors.
+**Notes to Mac Developers:** 
+* Mac developers might need to install the Xcode developer tools as part of this process. 
+* Mac developers may need to set the `date.timezone` in /etc/php.ini to avoid seeing errors. See [PHP time zones](http://php.net/manual/en/timezones.php) to locate your time zone. For example:
+```
+`date.timezone = "America/Denver"`
+```
 
 You can verify that each of the required components is installed by running the following commands one line at a time, at your command line or command prompt:
 ```
