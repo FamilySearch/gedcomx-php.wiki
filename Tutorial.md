@@ -15,7 +15,7 @@ Complete the activities in this document in sequence.
 
 If you want to use the PHP server for testing, open a console, move to your PHP project folder, and enter the following command:
 ```
-php -S localhost:5000
+php -S localhost:8080 -t src/
 ```
 ## Run and Edit tutorial.php
 
