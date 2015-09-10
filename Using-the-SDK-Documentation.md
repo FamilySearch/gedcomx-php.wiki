@@ -23,11 +23,11 @@ To orient you on how to navigate the gedcomx-php SDK documentation, the followin
 
 7. Click the link in the left side of the **getPerson()** Methods summary to see the **Person** class. 
 
-8. Click the link in the left side of the **getDisplayExtension()** Methods summary see the **DisplayProperties** class.
+8. Click the link in the left side of the **getDisplayExtension()** Methods summary to see the **DisplayProperties** class.
 
     **The DisplayProperties class is where you can get (or set) a person's information.**
 
-13. The **getName()** method getter is used to get the person's name.
+9. The **getName()** method getter is used to get the person's name.
 
 ## What Next?
 You might want to [examine](https://github.com/FamilySearch/gedcomx-php-sample-app) or [run](http://gedcomx-php-sample-app.herokuapp.com/) the sample app as your next step, or simply get started coding on your own.
