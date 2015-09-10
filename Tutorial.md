@@ -15,7 +15,7 @@ Complete the activities in this document in sequence.
 
 If you want to use the PHP server for testing, open a console, move to your PHP project folder, and enter the following command:
 ```
-php -S localhost:8080 -t src/
+php -S localhost:5000 -t src/
 ```
 ## Run and Edit tutorial.php
 
@@ -27,6 +27,6 @@ To complete the tutorial you will need to alternate between running and editing 
 
 * From a browser, run the tutorial.php app using the following URL and follow the on-screen instructions:
 
-[[http://localhost:8080/tutorial.php]]
+[[http://localhost:5000/tutorial.php]]
 
 ## (Proceed to [Step 4](https://github.com/FamilySearch/gedcomx-php/wiki/Using-the-SDK-Documentation) if Desired.)
