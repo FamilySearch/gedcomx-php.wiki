@@ -18,7 +18,7 @@
 
 3. Start the Internal PHP Web Server
 
-Open a console, move to your PHP project folder, and enter the following command:
+  Open a console, move to your tutorial project folder, and enter the following command:
 ```
 php -S localhost:5000
 ```
