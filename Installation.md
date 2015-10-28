@@ -8,7 +8,7 @@
 
   * Get the "HTTPS Clone URL" and copy it into the follow command to run from a console prompt at the location you want your project folder to reside.
 
-  `git clone <HTTPS Clone URL>`
+    `git clone <HTTPS Clone URL>`
 
   A project folder is created that contains all the files needed for you to complete the tutorial.
 
