@@ -9,7 +9,7 @@ Complete the activities in this document in sequence.
 
 To complete the tutorial you will need to alternate between running and editing the tutorial.php file.
 
-**Important!** You will need your app key for the first step of the tutorial. You can find your app key on the FamilySearch Developer website on the [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) page.
+* Find your app key on the FamilySearch Developer website on the [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) page.
 
 * Open your project copy of tutorial.php in an editor.
 
