@@ -14,7 +14,7 @@
 
 2. Install the PHP SDK
 
-Follow the gedcomx-php SDK [installation instructions](https://github.com/FamilySearch/gedcomx-php#installation).
+  Follow the gedcomx-php SDK [installation instructions](https://github.com/FamilySearch/gedcomx-php#installation).
 
 3. Start the Internal PHP Web Server
 
