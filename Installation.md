@@ -13,6 +13,7 @@
   A project folder is created that contains all the files needed for you to complete the tutorial.
 
 2. Install the PHP SDK
+
 Follow the gedcomx-php SDK [installation instructions](https://github.com/FamilySearch/gedcomx-php#installation).
 
 3. Start the Internal PHP Web Server
