@@ -19,7 +19,7 @@
 3. Start the Internal PHP Web Server
 
   Open a console, move to your tutorial project folder, and enter the following command:
-```
-php -S localhost:5000
-```
+  ```
+  php -S localhost:5000
+  ```
 ## (Proceed to [Step 3](https://github.com/FamilySearch/gedcomx-php/wiki/Tutorial) of the tutorial.)
