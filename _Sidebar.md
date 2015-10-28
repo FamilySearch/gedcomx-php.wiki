@@ -2,7 +2,7 @@
 
 **Tutorial**
 * Step 1: [[Register|Register]]
-* Step 2: [[Install the PHP SDK|Installation]]
+* Step 2: [[Set up|Installation]] your test environment
 * Step 3: [[Run tutorial.php|Tutorial]]
 * Step 4: [[Use the SDK Documentation|Using the SDK Documentation]]
 
