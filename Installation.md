@@ -1,5 +1,24 @@
-#Step 2: Install the gedcomx-php SDK
+#Step 2: Set Up Your Test Environment
 
+1. Clone a copy of the tutorial project into a local folder.
+
+  **NOTE:** You must have the [Git versioning system](http://git-scm.com/downloads) installed in order to clone this project. Alternatively, you can copy the content of the files one at a time to a project folder you create locally.
+
+  * Go to the Github FamilySearch [PHP SDK Tutorial project.](https://github.com/FamilySearch/php-sdk-tutorial-app)
+
+  * Get the "HTTPS Clone URL" and copy it into the follow command to run from a console prompt at the location you want your project folder to reside.
+
+  `git clone <HTTPS Clone URL>`
+
+  A project folder is created that contains all the files needed for you to complete the tutorial.
+
+2. Install the PHP SDK
 Follow the gedcomx-php SDK [installation instructions](https://github.com/FamilySearch/gedcomx-php#installation).
 
+3. Start the Internal PHP Web Server
+
+Open a console, move to your PHP project folder, and enter the following command:
+```
+php -S localhost:5000
+```
 ## (Proceed to [Step 3](https://github.com/FamilySearch/gedcomx-php/wiki/Tutorial) of the tutorial.)
