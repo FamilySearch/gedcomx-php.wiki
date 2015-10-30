@@ -16,7 +16,7 @@
 
   Follow the gedcomx-php SDK [installation instructions](https://github.com/FamilySearch/gedcomx-php#installation).
 
-3. (For Windows) Enable security certificates for PHP
+3. (For Windows) You might need to enable security certificates for PHP as follows:
 
   * Copy the cacert.pem file to a folder on your server. For example:
     `C:\xampp\php\extras\ssl`
