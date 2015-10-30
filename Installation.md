@@ -16,7 +16,14 @@
 
   Follow the gedcomx-php SDK [installation instructions](https://github.com/FamilySearch/gedcomx-php#installation).
 
-3. Start the Internal PHP Web Server
+3. Enable security certificates for PHP
+
+  * Copy the cacert.pem file to a folder on your server. (for example, C:\xampp\php\extras\ssl)
+  * Insert the following line into your php.ini file:
+  `curl.cainfo = "[pathtothisfile]\cacert.pem"`
+  For example `curl.cainfo = "C:\xampp\php\extras\ssl\cacert.pem"`
+
+4. Start the Internal PHP Web Server
 
   Open a console, move to your tutorial project folder, and enter the following command:
   ```
