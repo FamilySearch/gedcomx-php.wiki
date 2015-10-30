@@ -9,7 +9,7 @@ To orient you on how to navigate the gedcomx-php SDK documentation, the followin
 3. In the Classes Summary list, click the **FamilySearchClient** link to show the FamilySearchClient class details. Take a look at the following methods:
 
  * Familiarize yourself with the content of the ***_construct*** array method by clicking the associated links.
-  This is where you put your app key, a redirect URI, and access token. For an example, see the $clientOptions array in the Setup section of the [tutorial.php](https://gist.github.com/fsdevsupport/e2771a43dfdf43d0f746) file.
+  This is where you put your app key, a redirect URI, and access token. For an example, see the $clientOptions array in the SETUP section of the tutorial.php file you previously tested.
 
  * Examine the **getOAuth2AuthorizationURI()** method to familiarize yourself with its parameters and return value. This method directs the user to the FamilySearch login page and returns an authorization code. 
 
