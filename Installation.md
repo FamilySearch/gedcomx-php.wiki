@@ -18,12 +18,13 @@
 
 3. Enable security certificates for PHP
 
-  * Copy the cacert.pem file to a folder on your server. (for example, C:\xampp\php\extras\ssl)
+  * Copy the cacert.pem file to a folder on your server. For example:
+    `C:\xampp\php\extras\ssl)`
   * Insert the following line into your php.ini file:
 
-  `curl.cainfo = "[pathtothisfile]\cacert.pem"`
+    `curl.cainfo = "[pathtothisfile]\cacert.pem"`
 
-  For example `curl.cainfo = "C:\xampp\php\extras\ssl\cacert.pem"`
+    For example `curl.cainfo = "C:\xampp\php\extras\ssl\cacert.pem"`
 
 4. Start the Internal PHP Web Server
 
