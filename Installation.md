@@ -18,7 +18,7 @@
 
 3. (For Windows) Enable security certificates for PHP as follows:
 
-  * Copy the cacert.pem file to a folder on your server. For example:
+  * Copy the cacert.pem file found in your tutorial project folder into a folder on your server. You can copy it to any folder but you might want to put it in a logical spot in your PHP server folders. For example:
     `C:\xampp\php\extras\ssl`
   * Insert the following line into your php.ini file:
 
