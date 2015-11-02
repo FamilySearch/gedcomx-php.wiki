@@ -20,7 +20,7 @@
 
   * Copy the cacert.pem file found in your tutorial project folder into a folder on your server. You can copy it to any folder but you might want to put it in a logical spot in your PHP server folders. For example:
     `C:\xampp\php\extras\ssl`
-  * Insert the following line into your php.ini file:
+  * Insert the following line into your php.ini file which can be found in the root of your PHP server folder:
 
     `curl.cainfo = "[pathtothisfile]\cacert.pem"`
 
