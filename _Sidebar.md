@@ -16,4 +16,5 @@
 
 **Design**
 * [[Architecture]]
+* [[Dependencies]]
 * [[Testing]]
