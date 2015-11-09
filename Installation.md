@@ -2,11 +2,11 @@
 
 1. Clone a copy of the tutorial project into a local folder.
 
-  **NOTE:** You must have the [Git versioning system](http://git-scm.com/downloads) installed in order to clone this project. Alternatively, you can copy the content of the files one at a time to a project folder you create locally.
+  **NOTE:** You must have the [Git versioning system](http://git-scm.com/downloads) installed in order to clone this project. Alternatively, you can copy the content of the files one at a time to a project folder you create locally, or you can download a zipped copy and extract the files locally.
 
   * Go to the Github FamilySearch [PHP SDK Tutorial project.](https://github.com/FamilySearch/php-sdk-tutorial-app)
 
-  * Get the "HTTPS Clone URL" and copy it into the follow command to run from a console prompt at the location you want your project folder to reside.
+  * To clone a copy, get the "HTTPS Clone URL" and copy it into the follow command to run from a console prompt at the location you want your project folder to reside.
 
     `git clone <HTTPS Clone URL>`
 
