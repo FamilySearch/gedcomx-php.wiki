@@ -24,4 +24,4 @@ You must create your app and assign it a redirect URI on FamilySearch. When your
 * Click the "Add" button.
 * Click the "Save Changes" button.
 
-## (Proceed to [Step 2](https://github.com/FamilySearch/gedcomx-php/wiki/Installation) of the tutorial.)
+## (Proceed to [Step 2](https://github.com/FamilySearch/gedcomx-php/wiki/setup2) of the tutorial.)
