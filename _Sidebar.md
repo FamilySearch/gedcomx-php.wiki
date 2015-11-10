@@ -2,7 +2,7 @@
 
 **Tutorial**
 * Step 1: [[Register|Register]]
-* Step 2: [[Set up|Installation]] your test environment
+* Step 2: [[Set up|setup2]] your test environment
 * Step 3: [[Run|Tutorial]] tutorial.php
 * Step 4: [[Use|Using the SDK Documentation]] the SDK Documentation
 
