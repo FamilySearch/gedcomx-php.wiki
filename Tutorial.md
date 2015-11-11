@@ -9,7 +9,7 @@ To complete the tutorial you will need to alternate between editing the tutorial
 ## Create and run tutorial.php
 1. Copy the following code into a text file using your editor.
 
-<pre><code>
+<pre>
 <html><body>
   <head>
     <title>PHP Tutorial: FamilySearch PHP SDK</title>
@@ -57,7 +57,7 @@ function printPerson($person){
 ?>
 
 </body></html>
-</code></pre>
+</pre>
 
 2. Name the file tutorial.php and save it in your project folder.
 3. From a browser, run the tutorial.php app using the following URL:
