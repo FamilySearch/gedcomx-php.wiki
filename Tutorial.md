@@ -101,9 +101,9 @@ This app key is used to obtain an access token which is required by each FamilyS
     if(!isset($_GET['code'])) { // GET AN AUTHORIZATION CODE     
     header('Location: ' . $client->getOAuth2AuthorizationURI());
     }
-      // LOAD $code FROM THE URI PARAMS
-      $code = $_GET['code'];
-      // EXCHANGE THE AUTHORIZATION CODE FOR AN ACCESS TOKEN, AND STORE IT IN A SESSION VARIABLE
+    // LOAD $code FROM THE URI PARAMS
+    $code = $_GET['code'];
+    // EXCHANGE THE AUTHORIZATION CODE FOR AN ACCESS TOKEN, AND STORE IT IN A SESSION VARIABLE
     $_SESSION['fs_access_token'] = $client->authenticateViaOAuth2AuthCode($code)->getAccessToken();
   }
   ?>
