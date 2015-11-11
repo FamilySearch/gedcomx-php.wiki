@@ -13,7 +13,7 @@ To complete the tutorial you will alternate between editing the tutorial.php fil
     <head>
       <title>PHP Tutorial: FamilySearch PHP SDK</title>
     </head>
-    <h1>Welcome to the Tutorial for the Gedcom X PHP SDK</h1>
+    <h1>Welcome to the tutorial for the Gedcom X PHP SDK</h1>
   
     <?php
       // *** SETUP ***************************************************
@@ -59,7 +59,7 @@ To complete the tutorial you will alternate between editing the tutorial.php fil
   </body></html>
   ```
 2. Name the file tutorial.php and save it in your project folder.
-3. From a browser, run the tutorial.php app using the following URL:
+3. From a browser, run the tutorial.php app using the following URL, then return to these instructions:
 
   [[http://localhost:5000/tutorial.php]]
 
@@ -94,7 +94,7 @@ This app key is used to obtain an access token which is required by each FamilyS
 
 2. Find your app key in the FamilySearch Developer website on the [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) page.
 3. Copy your app key into the designated line of the SETUP code.
-4. Insert the following AUTHENTICATION CODE into the tutorial.php file.
+4. Insert the following AUTHENTICATE code into the tutorial.php file.
 
   ```
   if(!isset($_SESSION['fs_access_token'])){ // AUTHENTICATE
@@ -111,7 +111,7 @@ This app key is used to obtain an access token which is required by each FamilyS
     <p>The access token (Client ID) is:<br> 
     <?=$_SESSION['fs_access_token']?> <br>
     It has been stored in a session so that future interactions in this tutorial are authenticated.</p>
-  <h3>(Now, update the tutorial app to read the CURRENT USER.)</h3>
+  <h3>(Now, update the tutorial app to read the current user.)</h3>
   <?php
 
   ```
@@ -121,7 +121,7 @@ This app key is used to obtain an access token which is required by each FamilyS
 With your access token you can now use any of the methods in the PHP SDK.
 Start by reading the current user in the FamilySearch Tree.
 
-1. Insert the following CURRENT USER code into the tutorial.php file.
+1. Insert the following READ CURRENT USER code into the tutorial.php file.
 
   ```
     echo "<h1>Read Current User</h1>";       
