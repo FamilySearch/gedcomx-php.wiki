@@ -4,7 +4,7 @@
 
 This tutorial app will get you started with the FamilySearch gedcomx-php SDK.
 
-To complete the tutorial you will need to alternate between editing the tutorial.php file and running it in your browser.
+To complete the tutorial you will alternate between editing the tutorial.php file and running it in your browser.
 
 ## Create and run tutorial.php
 1. Copy the following code into a text file using your editor.
