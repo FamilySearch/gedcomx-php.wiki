@@ -8,55 +8,56 @@ To complete the tutorial you will need to alternate between editing the tutorial
 
 ## Create and run tutorial.php
 1. Copy the following code into a text file using your editor.
-```  
-<html><body>
-  <head>
-    <title>PHP Tutorial: FamilySearch PHP SDK</title>
-  </head>
-<h1>Welcome to the Tutorial for the Gedcom X PHP SDK</h1>
+  ```  
+  <html><body>
+    <head>
+      <title>PHP Tutorial: FamilySearch PHP SDK</title>
+    </head>
+    <h1>Welcome to the Tutorial for the Gedcom X PHP SDK</h1>
   
-  <?php
-  // *** SETUP ***************************************************
+    <?php
+      // *** SETUP ***************************************************
   
-  // *** AUTHENTICATE  ***************************************************
+      // *** AUTHENTICATE  *******************************************
   
-  // *** READ CURRENT USER ***************************************************
+      // *** READ CURRENT USER ***************************************
   
-  // *** SEARCH ***************************************************
+      // *** SEARCH **************************************************
   
-  // *** READ PID ***************************************************
+      // *** READ PID ************************************************
   
-  // =================== FUNCTIONS =======================
-  function printPerson($person){
+      // =================== FUNCTIONS =======================
+      function printPerson($person){
   
-  if(!$person) return;
-  $personId = $person->getId();
-  $displayInfo = $person->getDisplayExtension();
-?>
+      if(!$person) return;
+      $personId = $person->getId();
+      $displayInfo = $person->getDisplayExtension();
+    ?>
 
-  <h3><?= $displayInfo->getName(); ?></h3>
-    <div class="panel panel-default">
-      <table class="table">
-        <tr>
-          <th>ID</th>
-          <th>  Gender</th>
-          <th>  Birth Date</th>
-          <th>  Status</th>
-        </tr>
-        <tr>
-          <td><?= $personId; ?></td>
-          <td><?= $displayInfo->getGender(); ?></td>
-          <td><?= $displayInfo->getBirthDate(); ?></td>
-          <td><?= $person->isLiving() ? 'Living' : 'Deceased'; ?></td>
-        </tr>
-      </table>
-    </div>
-<?php
-	} // **END OF printPerson FUNCTION**	
-?>
+    <h3><?= $displayInfo->getName(); ?></h3>
+      <div class="panel panel-default">
+        <table class="table">
+          <tr>
+            <th>ID</th>
+            <th>  Gender</th>
+            <th>  Birth Date</th>
+            <th>  Status</th>
+          </tr>
+          <tr>
+            <td><?= $personId; ?></td>
+            <td><?= $displayInfo->getGender(); ?></td>
+            <td><?= $displayInfo->getBirthDate(); ?></td>
+            <td><?= $person->isLiving() ? 'Living' : 'Deceased'; ?></td>
+          </tr>
+        </table>
+      </div>
 
-</body></html>
-```
+    <?php
+      } // **END OF printPerson FUNCTION**	
+    ?>
+
+  </body></html>
+  ```
 2. Name the file tutorial.php and save it in your project folder.
 3. From a browser, run the tutorial.php app using the following URL:
 
@@ -64,30 +65,31 @@ To complete the tutorial you will need to alternate between editing the tutorial
 
 ## Authenticate with FamilySearch
 Your app must first authenticate a user with FamilySearch. 
-To authenticate you must have an app key that has been assigned to your app by FamilySearch.
+To authenticate you must use an app key that is assigned to your app by FamilySearch.
 This app key is used to obtain an access token which is required by each FamilySearch API endpoint.
 
 1. Insert the following AUTHENTICATION CODE into the tutorial.php file.
-  <pre><code>
-require '/vendor/autoload.php';
-use Gedcomx\Extensions\FamilySearch\Rs\Client\FamilySearchClient;
 
-// INITIALIZE A PHP SESSION
-session_start();
-$clientOptions = array(
-  'environment' => 'sandbox',
-// LOAD YOUR APP KEY (You can find your app key in "My Apps" on the FamilySearch developer site)
-  'clientId' => 'YOURAPPKEYGOESHERE',
-  'redirectURI' => 'http://localhost:5000/tutorial.php'
-  );
+  ```
+  require '/vendor/autoload.php';
+  use Gedcomx\Extensions\FamilySearch\Rs\Client\FamilySearchClient;
 
-if(isset($_SESSION['fs_access_token'])){
-  $clientOptions['accessToken'] = $_SESSION['fs_access_token'];
-}
-  // INSTANTIATE A CLIENT
-$client = new FamilySearchClient($clientOptions);
+  // INITIALIZE A PHP SESSION
+  session_start();
+  $clientOptions = array(
+    'environment' => 'sandbox',
+  // LOAD YOUR APP KEY (You can find your app key in "My Apps" on the FamilySearch developer site)
+    'clientId' => 'YOURAPPKEYGOESHERE',
+    'redirectURI' => 'http://localhost:5000/tutorial.php'
+    );
 
-  </code></pre>
+  if(isset($_SESSION['fs_access_token'])){
+    $clientOptions['accessToken'] = $_SESSION['fs_access_token'];
+  }
+    // INSTANTIATE A CLIENT
+  $client = new FamilySearchClient($clientOptions);
+
+  ```
 
 2. Find your app key in the FamilySearch Developer website on the [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) page.
 3. Copy your app key into the designated line of the AUTHENTICATION CODE.
