@@ -8,7 +8,7 @@ To complete the tutorial you will need to alternate between editing the tutorial
 
 ## Create and run tutorial.php
 1. Copy the following code into a text file using your editor.
-  <pre>
+  <pre class="dbprettyprint literal-block prettyprint lang-java">
 <html><body>
   <head>
     <title>PHP Tutorial: FamilySearch PHP SDK</title>
