@@ -8,8 +8,7 @@ To complete the tutorial you will need to alternate between editing the tutorial
 
 ## Create and run tutorial.php
 1. Copy the following code into a text file using your editor.
-
-<pre>
+  <pre>
 <html><body>
   <head>
     <title>PHP Tutorial: FamilySearch PHP SDK</title>
@@ -57,11 +56,9 @@ function printPerson($person){
 ?>
 
 </body></html>
-</pre>
-
+  </pre>
 2. Name the file tutorial.php and save it in your project folder.
 3. From a browser, run the tutorial.php app using the following URL:
-
   [[http://localhost:5000/tutorial.php]]
 
 ## Authenticate with FamilySearch
@@ -70,7 +67,6 @@ To authenticate you must have an app key that has been assigned to your app by F
 This app key is used to obtain an access token which is required by each FamilySearch API endpoint.
 
 1. Insert the following AUTHENTICATION CODE into the tutorial.php file.
-
 <pre><code>
 require '/vendor/autoload.php';
 use Gedcomx\Extensions\FamilySearch\Rs\Client\FamilySearchClient;
@@ -89,10 +85,9 @@ if(isset($_SESSION['fs_access_token'])){
 }
   // INSTANTIATE A CLIENT
 $client = new FamilySearchClient($clientOptions);
-</code></pre>
+  </code></pre>
 
 2. Find your app key in the FamilySearch Developer website on the [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) page.
-
 3. Copy your app key into the designated line of the AUTHENTICATION CODE.
 4. Save tutorial.php and refresh the page that is running it in your browser.
 
