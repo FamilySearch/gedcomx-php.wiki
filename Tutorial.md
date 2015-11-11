@@ -111,7 +111,7 @@ This app key is used to obtain an access token which is required by each FamilyS
     <p>The access token (Client ID) is:<br> 
     <?=$_SESSION['fs_access_token']?> <br>
     It has been stored in a session so that future interactions in this tutorial are authenticated.</p>
-  <h3>(Now, update the tutorial app to read the current user.)</h3>
+  <h3>(Now, update the tutorial app to READ CURRENT USER.)</h3>
   <?php
 
   ```
