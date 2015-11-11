@@ -10,7 +10,6 @@ To complete the tutorial you will need to alternate between editing the tutorial
 1. Copy the following code into a text file using your editor.
 
 <pre><code>
-
 <html><body>
   <head>
     <title>PHP Tutorial: FamilySearch PHP SDK</title>
@@ -58,9 +57,8 @@ function printPerson($person){
 ?>
 
 </body></html>
-
-
 </code></pre>
+
 2. Name the file tutorial.php and save it in your project folder.
 3. From a browser, run the tutorial.php app using the following URL:
 
@@ -91,8 +89,6 @@ if(isset($_SESSION['fs_access_token'])){
 }
   // INSTANTIATE A CLIENT
 $client = new FamilySearchClient($clientOptions);
-
-
 </code></pre>
 
 2. Find your app key in the FamilySearch Developer website on the [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) page.
